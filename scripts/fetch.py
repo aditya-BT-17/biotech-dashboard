@@ -34,7 +34,10 @@ def biorxiv(cat, days=4, limit=10):
             continue
         seen.add(doi)
         au = [a.strip() for a in (x.get("authors") or "").split(";") if a.strip()]
-        out.append([doi, clean(x.get("title")), au[0] + " et al." if len(au) > 2 else ", ".join(au), x.get("date", "")])
+        people = [{"name": x.get("author_corresponding", ""), "role": "Corresponding author",
+                   "aff": x.get("author_corresponding_institution", ""), "email": ""}] if x.get("author_corresponding") else []
+        out.append([doi, clean(x.get("title")), au[0] + " et al." if len(au) > 2 else ", ".join(au), x.get("date", ""),
+                    f"https://doi.org/{doi}", people])
         if len(out) >= limit:
             break
     return out
@@ -42,10 +45,10 @@ def biorxiv(cat, days=4, limit=10):
 # ---------- PubMed ----------
 PUBMED_Q = '("computational biology"[MeSH Terms] OR bioinformatics[Title/Abstract] OR biophysics[Title/Abstract] OR "protein language model"[Title/Abstract] OR "protein design"[Title/Abstract])'
 
-def pubmed(limit=8):
+def pubmed(limit=8, term=None, reldate=3):
     base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
-    q = urllib.parse.urlencode({"db": "pubmed", "term": PUBMED_Q, "retmode": "json", "retmax": limit,
-                                "sort": "pub_date", "datetype": "edat", "reldate": 3})
+    q = urllib.parse.urlencode({"db": "pubmed", "term": term or PUBMED_Q, "retmode": "json", "retmax": limit,
+                                "sort": "pub_date", "datetype": "edat", "reldate": reldate})
     ids = json.loads(get(base + "esearch.fcgi?" + q))["esearchresult"]["idlist"]
     if not ids:
         return []
@@ -130,6 +133,32 @@ def jobs(limit=10, max_age=45):
             print("job feed failed:", src, e)
     return out[:limit]
 
+# ---------- India ----------
+INDIA_PUBMED_Q = ('India[Affiliation] AND (bioinformatics[Title/Abstract] OR "computational biology"[Title/Abstract] '
+                  'OR genomics[Title/Abstract] OR "single-cell"[Title/Abstract] OR biophysics[Title/Abstract])')
+INDIA_NEWS_Q = ('(biotech OR biotechnology OR bioinformatics OR genomics OR "computational biology" OR BIRAC '
+                'OR "Department of Biotechnology" OR BioE3 OR GenomeIndia) India when:10d')
+
+def india_news(limit=10):
+    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+        {"q": INDIA_NEWS_Q, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
+    out, seen = [], set()
+    for x in rss(url):
+        t = x["t"]
+        src = ""
+        if " - " in t:  # Google News titles end with " - Source"
+            t, src = t.rsplit(" - ", 1)
+        k = t.lower()[:60]
+        if not x["u"].startswith("https://") or k in seen:
+            continue
+        seen.add(k)
+        out.append({"t": t.strip(), "s": "", "d": x["date"].isoformat() if x["date"] else "", "u": x["u"], "src": src.strip()})
+    out.sort(key=lambda x: x["d"], reverse=True)
+    return out[:limit]
+
+def india_papers():
+    return pubmed(limit=8, term=INDIA_PUBMED_Q, reldate=14)
+
 def main():
     try:
         old = json.load(open("data.json"))
@@ -142,7 +171,8 @@ def main():
         except Exception as e:
             print("bioRxiv failed:", c, e)
             data["papers"][c] = old.get("papers", {}).get(c, [])
-    for key, fn in (("pubmed", pubmed), ("news", news), ("jobs", jobs)):
+    for key, fn in (("pubmed", pubmed), ("news", news), ("jobs", jobs),
+                    ("india_news", india_news), ("india_papers", india_papers)):
         try:
             data[key] = fn() or old.get(key, [])
         except Exception as e:
@@ -150,7 +180,8 @@ def main():
             data[key] = old.get(key, [])
     json.dump(data, open("data.json", "w"), ensure_ascii=False, indent=1)
     print("papers:", {k: len(v) for k, v in data["papers"].items()}, "pubmed:", len(data["pubmed"]),
-          "news:", len(data["news"]), "jobs:", len(data["jobs"]))
+          "news:", len(data["news"]), "jobs:", len(data["jobs"]),
+          "india_news:", len(data["india_news"]), "india_papers:", len(data["india_papers"]))
 
 if __name__ == "__main__":
     main()

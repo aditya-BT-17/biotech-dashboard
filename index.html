@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Biotech morning dashboard</title>
-<meta name="claude:search" content="A daily morning dashboard for a biotech student focused on computational biology, bioinformatics and biophysics. It shows startup funding news, the newest bioRxiv preprints, upcoming conferences with countdowns, internship deadlines and quick learning bits. Sky-blue header band with section cards below, like a personal news briefing or start page.">
+<meta name="claude:search" content="A daily morning dashboard for a biotech student focused on computational biology, bioinformatics and biophysics. It ranks new preprints, startup news, an India biotech section, conferences and internships by the reader's interests with colour match badges, and keeps a personal research network of saved papers, authors and startups. Sky-blue header band with section cards, like a personal news briefing or start page.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -87,6 +87,22 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:
 .addi{display:flex;flex-wrap:wrap;gap:8px}
 .addi input{font:inherit;font-size:16px;min-height:44px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);flex:1 1 200px}
 nav .tunebtn{margin-left:auto;flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:0;background:var(--or);color:#1a0d00;font-weight:600;font-size:14px}
+.ind{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px}
+@media(max-width:800px){.ind{grid-template-columns:minmax(0,1fr)}}
+.kn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.kn a{display:block;text-decoration:none;border-radius:14px;padding:12px 14px;background:light-dark(#fff4ec,#2a1a0e);border:1px solid light-dark(#ffd9bf,#4a2a12)}
+.kn b{display:block;font-family:Outfit,sans-serif;font-size:26px;line-height:1.1;color:var(--ord)}
+.kn span{font-size:13px;color:var(--mut)}
+h4{font-family:Outfit,sans-serif;font-weight:600;font-size:18px;margin:16px 0 4px}
+#india{border-top:5px solid var(--or)}
+.sv{color:var(--ord);border-color:light-dark(#ffd9bf,#4a2a12)}.sv[data-on="1"]{background:var(--or);color:#1a0d00;border-color:var(--or);font-weight:600}
+#network{border-top:5px solid var(--sky)}
+.ncard{padding:14px 0;border-top:1px solid var(--line)}.ncard:first-of-type{border-top:0}
+.ppl{list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:10px}
+.ppl li{border-radius:12px;padding:10px 12px;background:light-dark(#f4f8fb,#0e1d31);border:1px solid var(--line);font-size:14px}
+.ppl b{font-size:15px}.ppl .aff{color:var(--mut);font-size:13px}
+.ncard textarea{width:100%;font:inherit;font-size:16px;min-height:60px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 10px;margin-top:6px}
+.links a{margin-right:12px;font-size:13px;color:var(--skyd)}
 footer{padding:0 0 40px;font-size:13px;color:var(--mut)}
 @media(prefers-reduced-motion:no-preference){.hl a{transition:transform .15s}.hl a:hover{transform:translateY(-2px)}}
 </style>
@@ -105,7 +121,7 @@ footer{padding:0 0 40px;font-size:13px;color:var(--mut)}
   </div>
 </header>
 <nav><div class="wrap">
-  <a href="#research">Research</a><a href="#startups">Startups</a><a href="#events">Conferences</a><a href="#internships">Internships</a><a href="#bits">Quick bits</a><button class="tunebtn" id="tunebtn" type="button" aria-expanded="false">Tune for me</button>
+  <a href="#research">Research</a><a href="#startups">Startups</a><a href="#india">India</a><a href="#events">Conferences</a><a href="#internships">Internships</a><a href="#bits">Quick bits</a><a href="#network">My network</a><button class="tunebtn" id="tunebtn" type="button" aria-expanded="false">Tune for me</button>
 </div></nav>
 <div id="tune" hidden><div class="wrap">
   <h2 style="font-size:22px">What you care about</h2>
@@ -127,6 +143,17 @@ footer{padding:0 0 40px;font-size:13px;color:var(--mut)}
     <div class="sh"><h2>Startup &amp; funding news</h2><span class="note" id="sstamp">Fierce Biotech, GEN, Endpoints, TechCrunch</span></div>
     <div id="news"></div>
   </section>
+  <section id="india" class="full">
+    <div class="sh"><h2>India Bio Pulse</h2><span class="note">Biotech, genomics and comp-bio happening in India</span></div>
+    <div class="ind">
+      <div><h4 style="margin-top:0">News from India</h4><div id="inews"></div></div>
+      <div>
+        <h4 style="margin-top:0">India in numbers</h4><div class="kn" id="ifacts"></div>
+        <h4>Events in India</h4><div id="ievents"></div>
+        <h4>New papers from Indian labs</h4><div id="ipapers"></div>
+      </div>
+    </div>
+  </section>
   <section id="events">
     <div class="sh"><h2>Conferences coming up</h2><span class="note">Countdown from today</span></div>
     <div id="evs"></div>
@@ -139,6 +166,14 @@ footer{padding:0 0 40px;font-size:13px;color:var(--mut)}
   <section id="bits" class="full">
     <div class="sh"><h2>Quick bits</h2><span class="note">Changes every day</span></div>
     <div class="bits" id="bitlist"></div>
+  </section>
+  <section id="network" class="full">
+    <div class="sh"><h2>My research network</h2><div class="tabs" id="nettabs"></div></div>
+    <p class="note" id="netinfo">Tap "Save to my network" on any paper or startup you'd like to work with. It keeps the topic, the authors, their institution and any email listed in the paper. It's saved in this browser, so use Download CSV to back it up.</p>
+    <form class="addi" id="addref" style="margin:4px 0 14px"><input id="refin" placeholder="Paste a DOI or paper link, e.g. 10.1101/2024.01.15.123456" aria-label="DOI or link"><button class="chip" type="submit" data-w="2">Find and save</button></form>
+    <p class="note" id="refst" aria-live="polite"></p>
+    <div id="netlist"></div>
+    <div class="fbs" style="margin-top:12px"><button class="fb" type="button" id="netcopy">Copy as table (paste into Sheets or Excel)</button><button class="fb" type="button" id="netcsv">Download CSV</button></div>
   </section>
 </main>
 </div>
@@ -238,7 +273,7 @@ function score(text){const t=' '+String(text||'').toLowerCase()+' ';let s=0;cons
 const badge=m=>m.tier?`<span class="badge b${m.tier}">${['','Some match','Good match','Great for you'][m.tier]}</span>`:'';
 const why=m=>m.tier>=2&&m.why.length?`<div class="why">Because you follow ${esc(m.why.slice(0,3).join(', '))}</div>`:'';
 const TXT={};
-const fb=id=>`<div class="fbs"><button class="fb" type="button" data-like="${esc(id)}">More like this</button><button class="fb" type="button" data-hide="${esc(id)}">Not for me</button></div>`;
+const fb=id=>`<div class="fbs"><button class="fb sv" type="button" data-save="${esc(id)}" data-on="${netHas(id)?1:0}">${netHas(id)?'★ In my network':'☆ Save to my network'}</button><button class="fb" type="button" data-like="${esc(id)}">More like this</button><button class="fb" type="button" data-hide="${esc(id)}">Not for me</button></div>`;
 function renderTune(){
  $('chips').innerHTML=Object.entries(prof.interests).map(([k,w])=>`<button class="chip" type="button" data-k="${esc(k)}" data-w="${w}">${esc(k)}${w===2?' · Love':w===1?' · Like':''}</button>`).join('');
  const top=Object.entries(prof.learned).filter(([,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([k])=>k);
@@ -246,18 +281,108 @@ function renderTune(){
 }
 function teach(id,dir){const t=TXT[id];if(!t)return;for(const w of words(t))prof.learned[w]=Math.max(-2,Math.min(2,(prof.learned[w]||0)+dir*.5));
  if(dir<0&&!prof.hidden.includes(id))prof.hidden=[...prof.hidden.slice(-200),id];saveP();all()}
+
+/* ---------- India Bio Pulse ---------- */
+let indiaNews=[
+ {t:'BIRAC-RDI Fund commits ₹485 crore to five deep-tech biotech startups',s:'First cohort under the Research, Development and Innovation (RDI) scheme: long-term loans, equity and hybrid funding of ₹5–200 crore per company. Term sheets worth ₹70.5 crore went to four more.',d:'2026-12-01',u:'https://www.newkerala.com/news/a/five-biotech-startups-secure-rs-485-crore-funding-485.htm',src:'NewKerala'},
+ {t:'DBT year-end review 2026: GenomeIndia, biofoundries and a national bio-computing network',s:'10,000+ genomes from 83 population groups, BioE3 biofoundries and biomanufacturing hubs, and 52 BTIS bioinformatics centres.',d:'2026-12-18',u:'https://kashmirdespatch.com/department-of-biotechnology-dbt-year-end-review-2026/',src:'DBT review'},
+ {t:'NITI Aayog roadmap for India as a bioeconomy powerhouse',s:'The national plan behind BioE3: biomanufacturing, biofoundries and skilling.',d:'2026-07-01',u:'https://www.niti.gov.in/sites/default/files/2026-07/Roadmap-for-Building-India-as-a-Leading-Bioeconomy-Powerhouse.pdf',src:'NITI Aayog'},
+ {t:'Synthetic biology startup StrainX Bioworks raises $13M Series A',s:'Led by Prime Venture Partners and Leo Capital; engineered microbial strains for biomanufacturing.',d:'2026-05-01',u:'https://yourstory.com/2026/05/prime-venture-leo-capital-back-biotech-startup-strainx-13-mn-round',src:'YourStory'},
+ {t:'Venomics AI raises $2.7M to turn venom into medicine',s:'Indian startup using AI to mine venom proteins and peptides for drug leads.',d:'',u:'https://inc42.com/buzz/venomics-ai-raises-2-7-mn-to-turn-venom-into-medicine/',src:'Inc42'}
+];
+let indiaPapers=[
+ {t:'Molecular docking and molecular dynamics simulations of anti-inflammatory phytochemicals',j:'Indian J Pharmacol',d:'2026 Dec',u:'https://doi.org/10.4103/ijp.ijp_284_26'},
+ {t:'Network pharmacology and molecular docking-based prediction of targets of piperine in Parkinson disease',j:'Indian J Pharmacol',d:'2026 Dec',u:'https://doi.org/10.4103/ijp.ijp_832_25'}
+];
+const indiaFacts=[
+ ['10,000+','genomes sequenced by GenomeIndia, from 83 population groups','https://kashmirdespatch.com/department-of-biotechnology-dbt-year-end-review-2026/'],
+ ['44M','previously unknown genetic variants found','https://kashmirdespatch.com/department-of-biotechnology-dbt-year-end-review-2026/'],
+ ['52','DBT BTIS bioinformatics centres across India','https://kashmirdespatch.com/department-of-biotechnology-dbt-year-end-review-2026/'],
+ ['₹485 cr','BIRAC-RDI funding to 5 startups, Dec 2026','https://www.newkerala.com/news/a/five-biotech-startups-secure-rs-485-crore-funding-485.htm']
+];
+const indiaEvents=[
+ {n:'APBioCon-India 2026: Decoding Life',w:'IBAB, Bengaluru · computational paradigms in biology',s:'2026-12-21',e:'2026-12-22',u:'https://www.biotecnika.org/2026/11/apbiocon-india-2026-ibab-bengaluru/'},
+ {n:'Science events across India',w:'IndiaBioscience keeps a running list of talks, workshops and schools',s:'',u:'https://indiabioscience.org/events'}
+];
+function renderIndia(){
+ const l=indiaNews.map((x,i)=>({...x,i,m:score(x.t+' '+x.s)})).filter(x=>!prof.hidden.includes(x.u)).sort((a,b)=>b.m.s-a.m.s||a.i-b.i);
+ $('inews').innerHTML=l.slice(0,8).map(x=>{TXT[x.u]=x.t+' '+x.s;META[x.u]={kind:'org',t:x.t,d:x.d,why:x.m.why};return `<div class="item m${x.m.tier}"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3>${x.s?`<p>${esc(x.s)}</p>`:''}<div class="meta">${badge(x.m)}${x.d&&/^\d{4}-\d\d-\d\d$/.test(x.d)?esc(fmt(x.d))+' · ':''}${esc(x.src||'')}</div>${fb(x.u)}</div>`}).join('')||'<p class="note">No India news today.</p>';
+ $('ifacts').innerHTML=indiaFacts.map(([n,t,u])=>`<a href="${esc(safe(u))}"><b>${esc(n)}</b><span>${esc(t)}</span></a>`).join('');
+ $('ievents').innerHTML=indiaEvents.filter(x=>!x.s||days(x.e||x.s)>=0).map(x=>{const n=x.s?days(x.s):null;return `<div class="item"><h3><a href="${esc(safe(x.u))}">${esc(x.n)}</a></h3><div class="meta">${n==null?'':n<=0?'<span class="tag due">Happening now</span>':`<span class="tag${n<=21?' due':''}">In ${n} day${n===1?'':'s'}</span>`}${x.s?esc(fmt(x.s))+(x.e?' – '+esc(fmt(x.e)):'')+' · ':''}${esc(x.w)}</div></div>`}).join('');
+ const p=indiaPapers.map((x,i)=>({...x,i,m:score(x.t)})).sort((a,b)=>b.m.s-a.m.s||a.i-b.i);
+ $('ipapers').innerHTML=p.slice(0,5).map(x=>{META[x.u]={kind:'paper',t:x.t,j:x.j,d:x.d,px:x.px,why:x.m.why};TXT[x.u]=x.t;return `<div class="item"><h3 style="font-size:15px"><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><div class="meta">${badge(x.m)}${esc(x.j)} · ${esc(x.d)}</div>${fb(x.u)}</div>`}).join('')||'<p class="note">None this week.</p>';
+}
+
+/* ---------- My research network ---------- */
+const META={};let MCP=null,DB=null;
+const NET={items:store.get('bt-net')||[]};
+const nid=u=>{let h=5381;for(const c of String(u))h=(h*33^c.charCodeAt(0))>>>0;return 'n'+h.toString(36)};
+const netHas=u=>NET.items.some(x=>x.u===u);
+const orgName=t=>String(t).split(/ (raises|lands|gets|comes|secures|commits|launches|partners|bags|closes|announces|unveils|wins|receives)\b/i)[0].replace(/^(Synthetic biology|Biotech|AI) startup /i,'').trim();
+const EMAIL=/[\w.+-]+@[\w-]+(\.[\w-]+)+/;
+function fromPubmed(a){const au=a?.authors||[];if(!au.length)return [];const pick=[];const add=(x,role)=>{if(!x||pick.some(p=>p.x===x))return;const affs=(x.affiliations||[]).join(' ');const em=(affs.match(EMAIL)||[''])[0].replace(/\.$/,'');pick.push({x,name:[x.fore_name,x.last_name].filter(Boolean).join(' '),role,aff:String((x.affiliations||[])[0]||'').replace(/\s*Electronic address:.*$/i,'').replace(EMAIL,'').replace(/[\s.;,]+$/,'').trim(),email:em})};
+ add(au[0],'First author');add(au[au.length-1],'Senior author, often the lab head');au.forEach(x=>{if(EMAIL.test((x.affiliations||[]).join(' ')))add(x,'Contact author')});return pick.map(({x,...p})=>p)}
+
+const parseRef=s=>{s=String(s).trim();const doi=((s.match(/10\.\d{4,9}\/[^\s?#"<>]+/)||[])[0]||'').replace(/[.,;)]+$/,'').replace(/(\.\d+)v\d+$/,'$1');const pmid=(s.match(/pubmed\.ncbi\.nlm\.nih\.gov\/(\d+)/)||[])[1]||(/^\d{6,9}$/.test(s)?s:'');return {doi,pmid,s}};
+const shortAu=list=>list.length>2?list[0]+' et al.':list.join(', ');
+
+async function resolveRef(raw){
+ const {doi,pmid,s}=parseRef(raw);const E='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/';
+ if(doi&&/^10\.(1101|64898)\//.test(doi)){try{const j=await (await fetch('https://api.biorxiv.org/details/biorxiv/'+doi)).json();const x=(j.collection||[]).slice(-1)[0];if(x?.title)return {t:x.title,a:shortAu(String(x.authors||'').split(';').map(v=>v.trim()).filter(Boolean)),j:'bioRxiv preprint',d:x.date||'',u:'https://doi.org/'+doi,people:x.author_corresponding?[{name:x.author_corresponding,role:'Corresponding author',aff:x.author_corresponding_institution||'',email:''}]:[]}}catch(e){}}
+ if(doi||pmid){try{const id=pmid||(await (await fetch(E+'esearch.fcgi?db=pubmed&retmode=json&term='+encodeURIComponent(doi+'[doi]'))).json()).esearchresult?.idlist?.[0];
+  if(id){const x=new DOMParser().parseFromString(await (await fetch(E+'efetch.fcgi?db=pubmed&retmode=xml&id='+id)).text(),'text/xml');const t=x.querySelector('ArticleTitle')?.textContent;
+   if(t){const au=[...x.querySelectorAll('AuthorList > Author')].map(a=>({fore_name:a.querySelector('ForeName')?.textContent||'',last_name:a.querySelector('LastName')?.textContent||'',affiliations:[...a.querySelectorAll('Affiliation')].map(f=>f.textContent)}));
+    const d2=x.querySelector('ArticleIdList ArticleId[IdType="doi"]')?.textContent||doi;
+    return {t,a:shortAu(au.map(a=>a.last_name).filter(Boolean)),j:x.querySelector('Journal ISOAbbreviation')?.textContent||x.querySelector('Journal Title')?.textContent||'',d:x.querySelector('PubDate Year')?.textContent||'',u:d2?'https://doi.org/'+d2:'https://pubmed.ncbi.nlm.nih.gov/'+id+'/',people:fromPubmed({authors:au})}}}}catch(e){}}
+ if(doi){try{const m=(await (await fetch('https://api.crossref.org/works/'+encodeURIComponent(doi))).json()).message;if(m?.title?.[0]){const au=(m.author||[]).map(a=>({fore_name:a.given||'',last_name:a.family||a.name||'',affiliations:(a.affiliation||[]).map(f=>f.name)}));
+   return {t:m.title[0],a:shortAu(au.map(a=>a.last_name).filter(Boolean)),j:(m['container-title']||[])[0]||'',d:((m.issued?.['date-parts']||[[]])[0]||[]).join('-'),u:'https://doi.org/'+doi,people:fromPubmed({authors:au})}}}catch(e){}
+  return {t:'DOI '+doi,a:'',j:'',d:'',u:'https://doi.org/'+doi,people:[],partial:1}}
+ if(/^https:\/\//.test(s)){let t=s;try{const x=new URL(s);t=x.hostname.replace(/^www\./,'')+x.pathname.replace(/\/$/,'')}catch(e){}return {kind:'link',t,u:s,people:[]}}
+ return null;
+}
+function netPersist(){store.set('bt-net',NET.items)}
+async function netWrite(e){netPersist();if(!DB)return;try{await DB.doc('network/'+e.id).set(JSON.parse(JSON.stringify(e)))}catch(err){}}
+async function netDel(e){NET.items=NET.items.filter(x=>x.id!==e.id);netPersist();renderNet();all();if(DB)try{await DB.doc('network/'+e.id).delete()}catch(err){}}
+async function netToggle(u){
+ const ex=NET.items.find(x=>x.u===u);if(ex){netDel(ex);return}
+ const m=META[u];if(!m)return;
+ const e={id:nid(u),kind:m.kind,t:m.t,u,authors:m.a||'',j:m.j||'',d:m.d||'',topics:(m.why||[]).slice(0,4),org:m.kind==='org'?orgName(m.t):'',people:[],note:'',status:m.kind==='paper'?'looking':'',saved:new Date().toISOString()};
+ NET.items=[e,...NET.items];netWrite(e);renderNet();all();
+ if(m.kind==='paper'){let p=[];try{p=await lookupPeople({...m,u})}catch(err){}e.people=p;e.status='done';netWrite(e);renderNet()}
+}
+let netTab='All';
+function renderNet(){
+ $('nettabs').innerHTML=['All','Scientists','Startups'].map(r=>`<button class="tab" type="button" data-nt="${r}" aria-pressed="${r===netTab}">${r}</button>`).join('');
+ const n=NET.items.length;const nl=document.querySelector('nav a[href="#network"]');if(nl)nl.textContent=n?`My network (${n})`:'My network';
+ const l=NET.items.filter(x=>netTab==='All'||(netTab==='Scientists'?x.kind==='paper':x.kind==='org'));
+ $('netlist').innerHTML=l.length?l.map(e=>{
+  const ppl=e.kind==='link'?'<p class="note">Article link. Add a note on why it matters.</p>':e.kind==='paper'?(e.status==='looking'?'<p class="note">Looking up the authors…</p>':e.people?.length?`<ul class="ppl">${e.people.map(p=>`<li><b>${esc(p.name)}</b> · ${esc(p.role)}<div class="aff">${esc(p.aff||'Institution not listed')}</div>${p.email?`<div>Email: <a href="mailto:${esc(p.email)}">${esc(p.email)}</a></div>`:'<div class="aff">No email in the paper</div>'}<div class="links"><a href="https://scholar.google.com/scholar?q=${encodeURIComponent('author:"'+p.name+'"')}">Scholar</a><a href="https://www.google.com/search?q=${encodeURIComponent(p.name+' '+(p.aff||'')+' lab email')}">Find lab page</a></div></li>`).join('')}</ul>`:`<p class="note">Authors: ${esc(e.authors||'not listed')}. Contact details weren't in the record; open the paper for the corresponding author.</p>`)
+   :`<div class="links" style="margin:6px 0"><b style="font-size:15px">${esc(e.org)}</b> <a href="https://www.linkedin.com/search/results/companies/?keywords=${encodeURIComponent(e.org)}">LinkedIn</a><a href="https://www.google.com/search?q=${encodeURIComponent(e.org+' careers internship')}">Careers</a><a href="https://www.google.com/search?q=${encodeURIComponent(e.org+' founder')}">Founders</a></div>`;
+  return `<div class="ncard"><div class="meta"><span class="tag">${e.kind==='paper'?'Scientist lead':e.kind==='link'?'Article':'Startup'}</span>${e.j?esc(e.j)+' · ':''}Saved ${esc(new Date(e.saved).toLocaleDateString('en-IN',{day:'numeric',month:'short'}))}${e.topics?.length?' · '+esc(e.topics.join(', ')):''}</div><h3 style="font-size:17px"><a href="${esc(safe(e.u))}">${esc(e.t)}</a></h3>${ppl}<textarea data-note="${esc(e.id)}" aria-label="Your note" placeholder="Your note: why it interests you, what you'd ask them">${esc(e.note||'')}</textarea><div class="fbs"><button class="fb" type="button" data-rm="${esc(e.id)}">Remove</button></div></div>`}).join(''):'<p class="note">Nothing saved yet.</p>';
+}
+function netRows(){const r=[];for(const e of NET.items){const ps=e.people?.length?e.people:[{}];for(const p of ps)r.push({Type:e.kind==='paper'?'Scientist lead':e.kind==='link'?'Article':'Startup',Title:e.t,Link:e.u,Topics:(e.topics||[]).join(', '),Organisation:e.org||'',Person:p.name||'',Role:p.role||'',Institution:p.aff||'',Email:p.email||'',Note:e.note||'',Saved:(e.saved||'').slice(0,10)})}return r}
+
+async function lookupPeople(m){
+ if(Array.isArray(m.px)&&m.px.length)return m.px;
+ const doi=m.doi||(String(m.u).match(/doi\.org\/(.+)$/)||[])[1];if(!doi)return [];
+ if(/^10\.(1101|64898)\//.test(doi)){try{const j=await (await fetch('https://api.biorxiv.org/details/biorxiv/'+doi)).json();const x=(j.collection||[]).slice(-1)[0];if(x?.author_corresponding)return [{name:x.author_corresponding,role:'Corresponding author',aff:x.author_corresponding_institution||'',email:''}]}catch(e){}}
+ try{const E='https://eutils.ncbi.nlm.nih.gov/entrez/eutils/';const id=(await (await fetch(E+'esearch.fcgi?db=pubmed&retmode=json&term='+encodeURIComponent(doi+'[doi]'))).json()).esearchresult?.idlist?.[0];
+  if(id){const x=new DOMParser().parseFromString(await (await fetch(E+'efetch.fcgi?db=pubmed&retmode=xml&id='+id)).text(),'text/xml');
+   const au=[...x.querySelectorAll('AuthorList > Author')].map(a=>({fore_name:a.querySelector('ForeName')?.textContent||'',last_name:a.querySelector('LastName')?.textContent||'',affiliations:[...a.querySelectorAll('Affiliation')].map(f=>f.textContent)}));return fromPubmed({authors:au})}}catch(e){}
+ return [];
+}
 /* ---------- render ---------- */
 function renderNews(){
  const l=startups.map((x,i)=>({...x,i,m:score(x.t+' '+x.s)})).filter(x=>!prof.hidden.includes(x.u)).sort((a,b)=>b.m.s-a.m.s||a.i-b.i);
- $('news').innerHTML=l.map(x=>{TXT[x.u]=x.t+' '+x.s;return `<div class="item m${x.m.tier}"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><p>${esc(x.s)}</p><div class="meta">${badge(x.m)}${x.amt?`<span class="amt">${esc(x.amt)}</span> · `:''}${esc(x.d)}</div>${why(x.m)}${fb(x.u)}</div>`}).join('');
+ $('news').innerHTML=l.map(x=>{TXT[x.u]=x.t+' '+x.s;META[x.u]={kind:'org',t:x.t,d:x.d,why:x.m.why};return `<div class="item m${x.m.tier}"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><p>${esc(x.s)}</p><div class="meta">${badge(x.m)}${x.amt?`<span class="amt">${esc(x.amt)}</span> · `:''}${esc(x.d)}</div>${why(x.m)}${fb(x.u)}</div>`}).join('');
 }
 let cat='foryou',papers=structuredClone(papersSnap);
 const cats=['bioinformatics','biophysics','systems biology','synthetic biology'];const tabs=[...cats,'pubmed'];const TABS=tabs;
 function renderCats(){$('cats').innerHTML=['foryou',...TABS].map(c=>`<button class="tab" type="button" data-c="${c}" aria-pressed="${c===cat}">${c==='foryou'?'For you':c==='pubmed'?'PubMed':c[0].toUpperCase()+c.slice(1)}</button>`).join('')}
 function renderPapers(){
  const src=cat==='foryou'?Object.values(papers).flat():(papers[cat]||[]);const seen=new Set();
- const l=src.map(([doi,t,a,d,u],i)=>({t,a,d,i,u:u||('https://doi.org/'+doi),m:score(t)})).filter(x=>!seen.has(x.u)&&seen.add(x.u)&&!prof.hidden.includes(x.u)).sort((a,b)=>b.m.s-a.m.s||a.i-b.i);
- $('papers').innerHTML=l.length?l.slice(0,8).map(x=>{TXT[x.u]=x.t;return `<div class="item m${x.m.tier}"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><div class="meta">${badge(x.m)}${esc(x.a)} · ${esc(x.d)}</div>${why(x.m)}${fb(x.u)}</div>`}).join(''):'<p class="note">Nothing here yet for this category.</p>';
+ const l=src.map(([doi,t,a,d,u,px],i)=>({doi,px,t,a,d,i,u:u||('https://doi.org/'+doi),m:score(t)})).filter(x=>!seen.has(x.u)&&seen.add(x.u)&&!prof.hidden.includes(x.u)).sort((a,b)=>b.m.s-a.m.s||a.i-b.i);
+ $('papers').innerHTML=l.length?l.slice(0,8).map(x=>{TXT[x.u]=x.t;META[x.u]={kind:'paper',t:x.t,a:x.a,d:x.d,doi:x.doi,px:x.px,why:x.m.why};return `<div class="item m${x.m.tier}"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><div class="meta">${badge(x.m)}${esc(x.a)} · ${esc(x.d)}</div>${why(x.m)}${fb(x.u)}</div>`}).join(''):'<p class="note">Nothing here yet for this category.</p>';
 }
 function renderEvents(){
  const l=events.filter(x=>days(x.e||x.s)>=0);
@@ -285,20 +410,36 @@ function renderHL(){
  else if(e)c.push([`In ${days(e.s)} days`,e.n,e.u]);
  $('hl').innerHTML=c.map(([k,t,u])=>`<a href="${esc(safe(u))}"><b>${esc(k)}</b><span>${esc(t)}</span></a>`).join('');
 }
-function all(){renderNews();renderCats();renderPapers();renderEvents();renderJobs();renderBits();renderHL()}
+function all(){renderNews();renderIndia();renderCats();renderPapers();renderEvents();renderJobs();renderBits();renderHL()}
 
 all();
 $('tunebtn').addEventListener('click',()=>{const t=$('tune');t.hidden=!t.hidden;$('tunebtn').setAttribute('aria-expanded',!t.hidden);renderTune()});
 $('chips').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b)return;const k=b.dataset.k;prof.interests[k]=((prof.interests[k]||0)+1)%3;saveP();renderTune();all()});
 $('addf').addEventListener('submit',e=>{e.preventDefault();const v=$('newi').value.trim();if(!v)return;prof.interests[v.slice(0,40)]=2;$('newi').value='';saveP();renderTune();all()});
 $('resetl').addEventListener('click',()=>{prof.learned={};prof.hidden=[];saveP();renderTune();all()});
-document.addEventListener('click',e=>{const l=e.target.closest('[data-like]'),h=e.target.closest('[data-hide]');if(l){teach(l.dataset.like,1);}if(h)teach(h.dataset.hide,-1)});
+document.addEventListener('click',e=>{const sv=e.target.closest('[data-save]');if(sv)netToggle(sv.dataset.save);const l=e.target.closest('[data-like]'),h=e.target.closest('[data-hide]');if(l){teach(l.dataset.like,1);}if(h)teach(h.dataset.hide,-1)});
+$('addref').addEventListener('submit',async e=>{e.preventDefault();const v=$('refin').value.trim();if(!v)return;const st=$('refst');st.textContent='Looking it up…';
+ let r=null;try{r=await resolveRef(v)}catch(err){}
+ if(!r){st.textContent="That doesn't look like a DOI, PubMed link or web link.";return}
+ if(netHas(r.u)){st.textContent='Already in your network.';return}
+ const x={id:nid(r.u),kind:r.kind||'paper',t:r.t,u:r.u,authors:r.a||'',j:r.j||'',d:r.d||'',topics:score(r.t).why.slice(0,4),org:'',people:r.people||[],note:'',status:'done',saved:new Date().toISOString(),added:1};
+ NET.items=[x,...NET.items];netWrite(x);renderNet();all();$('refin').value='';
+ st.textContent=r.partial?'Saved, but I could not find the title or authors for that DOI. Add a note so you remember it.':r.kind==='link'?'Link saved. Add a note so you remember why.':'Saved: '+r.t;
+});
+$('nettabs').addEventListener('click',e=>{const b=e.target.closest('[data-nt]');if(!b)return;netTab=b.dataset.nt;renderNet()});
+$('netlist').addEventListener('click',e=>{const b=e.target.closest('[data-rm]');if(!b)return;const x=NET.items.find(i=>i.id===b.dataset.rm);if(x)netDel(x)});
+$('netlist').addEventListener('change',e=>{const t=e.target.closest('[data-note]');if(!t)return;const x=NET.items.find(i=>i.id===t.dataset.note);if(x){x.note=t.value.slice(0,2000);netWrite(x)}});
+$('netcopy').addEventListener('click',async()=>{const r=netRows();if(!r.length)return;const k=Object.keys(r[0]);const tsv=[k.join('\t'),...r.map(o=>k.map(c=>String(o[c]).replace(/[\t\n]/g,' ')).join('\t'))].join('\n');try{await navigator.clipboard.writeText(tsv);$('netcopy').textContent='Copied. Paste into Sheets or Excel'}catch{$('netcopy').textContent='Copy was blocked by the browser'}});
+renderNet();
+$('netcsv').addEventListener('click',()=>{const r=netRows();if(!r.length)return;const k=Object.keys(r[0]);const q=v=>'"'+String(v).replace(/"/g,'""')+'"';const csv=[k.join(','),...r.map(o=>k.map(c=>q(o[c])).join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='my-research-network.csv';a.click()});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderCats();renderPapers()});
 $('reg').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;reg=b.dataset.r;store.set('bt-region',reg);renderJobs()});
 fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
  for(const c of cats)if(d.papers?.[c]?.length)papers[c]=d.papers[c];
  if(Array.isArray(d.pubmed)&&d.pubmed.length)papers.pubmed=d.pubmed.map(x=>['',x.t,x.j,x.d,x.u]);
  if(Array.isArray(d.news)&&d.news.length)startups=d.news.map(x=>({t:x.t,s:x.s,amt:'',d:(x.d?fmt(x.d):'')+(x.src?' · '+x.src:''),u:x.u}));
+ if(Array.isArray(d.india_news)&&d.india_news.length)indiaNews=d.india_news;
+ if(Array.isArray(d.india_papers)&&d.india_papers.length)indiaPapers=d.india_papers;
  if(Array.isArray(d.jobs)){const names=new Set(jobs.map(j=>j.n));jobs=jobs.concat(d.jobs.filter(j=>!names.has(j.n)).map(j=>({n:j.n,r:'India',w:(j.w||'')+(j.d?' Posted '+fmt(j.d)+'.':''),u:j.u})))}
  const u=d.updated?new Date(d.updated.replace('Z',':00Z')):null;
  $('rstat').textContent=u&&!isNaN(u)?'Data updated '+u.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
