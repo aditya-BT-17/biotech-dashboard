@@ -84,41 +84,92 @@ def rss(url):
                 except Exception:
                     d = None
         desc = pick("description", "summary")
+        cr = pick("creator", "author")
+        auth = clean(cr.text if cr is not None and cr.text else (cr.findtext("{http://www.w3.org/2005/Atom}name") if cr is not None else ""))
+        src = f.get("source")
         items.append({"t": clean(f["title"].text if "title" in f else ""), "s": clean(desc.text if desc is not None else "", 220),
-                      "u": (href or "").strip(), "date": d})
+                      "u": (href or "").strip(), "date": d, "auth": auth or "",
+                      "srcname": clean(src.text) if src is not None and src.text else ""})
     return items
 
+def gnews(q):
+    """Google News RSS search (free, no key)."""
+    return "https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"})
+
+# Specialist biotech / science outlets: keep items that mention a relevant keyword.
 NEWS_FEEDS = {
     "Fierce Biotech": "https://www.fiercebiotech.com/rss/xml",
     "GEN": "https://www.genengnews.com/feed/",
     "Endpoints": "https://endpts.com/feed/",
-    "TechCrunch Biotech": "https://techcrunch.com/category/biotech-health/feed/",
+    "STAT": "https://www.statnews.com/feed/",
+    "BioPharma Dive": "https://www.biopharmadive.com/feeds/news/",
+    "Labiotech": "https://www.labiotech.eu/feed/",
+    "Nature Biotechnology": "https://www.nature.com/nbt.rss",
+    "ScienceDaily": "https://www.sciencedaily.com/rss/computers_math/computational_biology.xml",
+    "Phys.org": "https://phys.org/rss-feed/biology-news/biotechnology/",
+    "Quanta": "https://www.quantamagazine.org/biology/feed/",
 }
-NEWS_KEYS = re.compile(r"\b(AI|machine learning|protein|genom|bioinformatic|computational|startup|seed|series [a-d]|raises|funding|launch|antibod|CRISPR|sequenc|single-cell|structure)", re.I)
+# General outlets and news searches: must also mention biology.
+GENERAL_FEEDS = {
+    "TechCrunch": "https://techcrunch.com/category/biotech-health/feed/",
+    "Google News: comp bio": gnews('"computational biology" OR bioinformatics when:7d'),
+    "Google News: AI bio startups": gnews('("AI drug discovery" OR "protein design" OR "genomics startup" OR "techbio") when:7d'),
+    "Google News: GenomeWeb": gnews("site:genomeweb.com when:7d"),
+}
+NEWS_KEYS = re.compile(r"\b(AI|machine learning|protein|genom|bioinformatic|computational|startup|seed|series [a-d]|raises|funding|launch|antibod|CRISPR|sequenc|single-cell|structure|model)", re.I)
+BIO_KEYS = re.compile(r"(bio|protein|genom|gene\b|genes|cell|drug|therap|antibod|DNA|RNA|CRISPR|molecul|enzyme|microb|sequenc|pharma)", re.I)
+SOURCES = {}
 
 JOB_FEEDS = {"Biotecnika": "https://www.biotecnika.org/feed/"}
 JOB_KEYS = re.compile(r"(intern|fellowship|summer research|training programme|training program|SRFP|workshop)", re.I)
 
-def news(limit=10, max_age=10):
+def news(limit=30, max_age=10, per_source=6):
     out = []
-    for src, url in NEWS_FEEDS.items():
+    feeds = [(k, v, False) for k, v in NEWS_FEEDS.items()] + [(k, v, True) for k, v in GENERAL_FEEDS.items()]
+    for src, url, strict in feeds:
+        n = 0
         try:
             for x in rss(url):
                 if x["date"] and (TODAY - x["date"]).days > max_age:
                     continue
-                if NEWS_KEYS.search(x["t"] + " " + x["s"]) and x["u"].startswith("https://"):
-                    out.append({**x, "src": src})
+                text = x["t"] + " " + x["s"]
+                if not x["u"].startswith("https://") or not NEWS_KEYS.search(text):
+                    continue
+                if strict and not BIO_KEYS.search(text):
+                    continue
+                name = src
+                if src.startswith("Google News"):
+                    if " - " in x["t"]:
+                        x["t"], tail = x["t"].rsplit(" - ", 1)
+                        name = x["srcname"] or tail
+                    x["s"] = ""  # Google News descriptions are just link lists
+                out.append({**x, "src": name})
+                n += 1
+            SOURCES[src] = n
         except Exception as e:
+            SOURCES[src] = "failed"
             print("news feed failed:", src, e)
     out.sort(key=lambda x: x["date"] or dt.date.min, reverse=True)
-    seen, res = set(), []
+    seen, res, per = set(), [], {}
     for x in out:
-        k = x["t"].lower()[:60]
-        if k in seen:
+        k = re.sub(r"[^a-z0-9]", "", x["t"].lower())[:50]
+        if k in seen or per.get(x["src"], 0) >= per_source:
             continue
         seen.add(k)
+        per[x["src"]] = per.get(x["src"], 0) + 1
         res.append({"t": x["t"], "s": x["s"], "d": x["date"].isoformat() if x["date"] else "", "u": x["u"], "src": x["src"]})
     return res[:limit]
+
+def arxiv(limit=12):
+    """Newest arXiv quantitative-biology papers (genomics, biomolecules, quantitative methods, networks)."""
+    items = rss("https://rss.arxiv.org/rss/q-bio.GN+q-bio.BM+q-bio.QM+q-bio.MN")
+    out = []
+    for x in items[:limit]:
+        au = [a.strip() for a in re.split(r",| and ", x["auth"]) if a.strip()]
+        out.append(["", x["t"], au[0] + " et al." if len(au) > 2 else ", ".join(au), x["date"].isoformat() if x["date"] else "",
+                    x["u"], []])
+    SOURCES["arXiv q-bio"] = len(out)
+    return out
 
 def jobs(limit=10, max_age=45):
     out = []
@@ -139,11 +190,17 @@ INDIA_PUBMED_Q = ('India[Affiliation] AND (bioinformatics[Title/Abstract] OR "co
 INDIA_NEWS_Q = ('(biotech OR biotechnology OR bioinformatics OR genomics OR "computational biology" OR BIRAC '
                 'OR "Department of Biotechnology" OR BioE3 OR GenomeIndia) India when:10d')
 
-def india_news(limit=10):
-    url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-        {"q": INDIA_NEWS_Q, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
+def india_news(limit=12):
+    urls = ["https://news.google.com/rss/search?" + urllib.parse.urlencode({"q": q, "hl": "en-IN", "gl": "IN", "ceid": "IN:en"})
+            for q in (INDIA_NEWS_Q, "site:biospectrumindia.com when:7d")]
+    items = []
+    for url in urls:
+        try:
+            items += rss(url)
+        except Exception as e:
+            print("india feed failed:", url[:80], e)
     out, seen = [], set()
-    for x in rss(url):
+    for x in items:
         t = x["t"]
         src = ""
         if " - " in t:  # Google News titles end with " - Source"
@@ -171,6 +228,11 @@ def main():
         except Exception as e:
             print("bioRxiv failed:", c, e)
             data["papers"][c] = old.get("papers", {}).get(c, [])
+    try:
+        data["papers"]["arxiv"] = arxiv() or old.get("papers", {}).get("arxiv", [])
+    except Exception as e:
+        print("arXiv failed:", e)
+        data["papers"]["arxiv"] = old.get("papers", {}).get("arxiv", [])
     for key, fn in (("pubmed", pubmed), ("news", news), ("jobs", jobs),
                     ("india_news", india_news), ("india_papers", india_papers)):
         try:
@@ -178,6 +240,7 @@ def main():
         except Exception as e:
             print(key, "failed:", e)
             data[key] = old.get(key, [])
+    data["sources"] = SOURCES
     json.dump(data, open("data.json", "w"), ensure_ascii=False, indent=1)
     print("papers:", {k: len(v) for k, v in data["papers"].items()}, "pubmed:", len(data["pubmed"]),
           "news:", len(data["news"]), "jobs:", len(data["jobs"]),

@@ -1,13 +1,14 @@
 name: Update dashboard data
 on:
   schedule:
-    - cron: "30 0 * * *"   # every day 00:30 UTC = 6:00 AM IST
+    - cron: "30 0,7,13 * * *"   # 6:00 AM, 12:30 PM and 6:30 PM IST
   workflow_dispatch:        # lets you run it by hand from the Actions tab
 permissions:
   contents: write
 jobs:
   update:
     runs-on: ubuntu-latest
+    concurrency: update-data
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
