@@ -1,0 +1,320 @@
+{
+ "updated": "2026-12-20T20:09Z",
+ "papers": {
+  "bioinformatics": [
+   [
+    "10.64898/2026.12.14.773857",
+    "Protein language models do not share a universal latent space geometry",
+    "Xenos, A. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773968",
+    "LORIS: learning from non-coding RNA reduces reading frame bias and improves splice-variant prediction",
+    "Chen, K. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773876",
+    "Trapiche: Biome classification of metagenomic datasets using text and taxonomic profiles",
+    "Sanchez Fragoso, J. S. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773995",
+    "Multi-parametric MRI encodes signals that predict spatial gene expression in the mouse brain",
+    "Xu, B. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.08.771391",
+    "EpiHydra : Robust Multi-Clock Epigenetic Age Estimation via Foundation Model Adaptation",
+    "Ryan, B. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773882",
+    "Improving Generative Molecular Design with On-the-Fly Diversity Metrics",
+    "Winkler, J. M. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.10.19.760131",
+    "Machine Learning-Guided Screening and Molecular Modeling for the Identification of Potential PRMT5 Inhibitors in Cancer",
+    "Hossan, M. S. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773953",
+    "Workflow Design Limits LLM Agent Performance in Cancer Single-Cell RNA Sequencing Annotation",
+    "Chu, V. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773835",
+    "AbI: an agentic framework for therapeutic antibody optimisation",
+    "Ziv, Y. et al.",
+    "2026-12-16"
+   ],
+   [
+    "10.64898/2026.12.14.773913",
+    "Generalized Lotka-Volterra models fit to microbial community profiles reveal context-dependent bacterial interactions",
+    "Litos, A. et al.",
+    "2026-12-16"
+   ]
+  ],
+  "biophysics": [
+   [
+    "10.64898/2026.06.10.731383",
+    "MAHLER: Integrating Metadynamics and Inverse Folding to Predict Antibody-Antigen Kinetics",
+    "Teng, D. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.16.774517",
+    "Single-molecule visualization of transcription-replication conflicts reveals multiple orientation-dependent stalling and recovery pathways",
+    "Nagae, F. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.16.774507",
+    "Pore blockade as a mutation-agnostic strategy for TRPV4 channelopathies",
+    "Wang, J. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.14.774014",
+    "A magnetic window for mitochondrial superoxide: where flavin radical pairs respond, and how to measure it",
+    "Martino, C. F., Castello, P. R.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.17.774520",
+    "Real-time imaging of single receptor-cargo entry into a biomimetic peroxisomal pore",
+    "Wang, S. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.15.774436",
+    "3D chemical imaging by oblique light-sheet nonlinear optical microscopy",
+    "Lee, G. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.17.774466",
+    "FastScan: Optical stabilization for high-throughput tilescan imaging in optical microscopy",
+    "Verheyen, J. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.16.773401",
+    "AbLab: A Multi-Instance, Multi-Task Model for Antibody Developability Predictions",
+    "Kannan, D. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.16.774697",
+    "Effective concentration of native disordered linkers requires volume exclusion and specific interactions beyond polymer physics",
+    "Song, J. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.14.773481",
+    "Rapid prediction of DNA origami structure by staged energy minimization",
+    "Aksel, T. et al.",
+    "2026-12-16"
+   ]
+  ],
+  "systems biology": [
+   [
+    "10.64898/2026.12.15.774350",
+    "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types",
+    "Keshk, O. et al.",
+    "2026-12-20"
+   ],
+   [
+    "10.64898/2026.12.12.773482",
+    "Structural and stochastic characterization of Boolean network dynamics in a model of Ebola immunity",
+    "Mondal, A. et al.",
+    "2026-12-19"
+   ],
+   [
+    "10.64898/2026.12.17.774901",
+    "Excretion kernels, structural symmetries and practical identifiability of asymptomatic transmission in environmental cholera models",
+    "Djoukwe Tapi, M. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774977",
+    "Matroids reveal structural sources of robustness via sparse invariants in general chemical reaction networks",
+    "Mokhtar, A. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774914",
+    "Precision pan-omic profiling of the bone marrow stromal niche defines drug-resistance signatures in FLT3-mutated AML",
+    "Goel, R. K. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774879",
+    "Topological Data Analysis Reveals Functional Substructure in Disease Modules of the Human Interactome",
+    "Loscalzo, J. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.11.772514",
+    "Model-predicted short-chain fatty acid production in response to medium composition and hydrogen availability in Xylanibacter ruminicola",
+    "Bonhof, S. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.15.774078",
+    "A CSF myeloid population mirrors CD204high brain microglia-like cells and orchestrates neuroimmune dysregulation in treated HIV",
+    "Filippidis, P. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.13.773697",
+    "Parameter estimation via physics-informed neural networks with identifiability analysis for moment-closure models of stochastic reaction networks",
+    "Hossain, K. et al.",
+    "2026-12-17"
+   ],
+   [
+    "10.64898/2026.12.17.774792",
+    "Robust 2D and 3D cell tracking across modalities and cell types",
+    "Kanazawa, T., Funahashi, A.",
+    "2026-12-17"
+   ]
+  ],
+  "synthetic biology": [
+   [
+    "10.64898/2026.12.18.775146",
+    "A framework for exploiting evolutionary regulatory sequence diversity for large-scale synthetic biology.",
+    "Alvarez-Gonzalez, G. et al.",
+    "2026-12-19"
+   ],
+   [
+    "10.64898/2026.12.17.774826",
+    "Programmable Color and Optical Function in Engineered Living Materials",
+    "Blanch Asensio, M. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774963",
+    "miRNA-Mediated Expression Control Calibrates Developmental Regulator Based Regeneration",
+    "Nasti, R. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774910",
+    "High-resolution Carbon Uptake Profiling Reveals Growth-decoupled Sucrose Production in the Cyanobacterium Synechococcus elongatus UTEX 2973",
+    "Jones, C. M., Pakrasi, H. B.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774871",
+    "De novo design and potentiation of anti-CRISPRs across the hypercompact Cas12f family",
+    "Kim, D.-W. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.18.775075",
+    "A split-luciferase platform for rapid in vivo screening of blood-brain barrier penetrating proteins",
+    "He, Y. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.16.774653",
+    "Robust assembly of plant plastomes in yeast for synthetic biology",
+    "Meaney, J. S. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774552",
+    "Temperature-switchable synthetic transcription factors for tunable gene expression in yeast",
+    "Gu, S. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.64898/2026.12.17.774123",
+    "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
+    "Ravindran, R. et al.",
+    "2026-12-18"
+   ],
+   [
+    "10.1101/2025.11.20.689577",
+    "STAMPS: Signal-peptide Transformer for Augmenting Mammalian Protein Secretion",
+    "Gabrielli, J. et al.",
+    "2026-12-17"
+   ]
+  ]
+ },
+ "pubmed": [
+  {
+   "t": "Dynamic stringent-response engineering enables growth-production decoupling and spinosad overproduction in Saccharopolyspora spinosa.",
+   "j": "Synth Syst Biotechnol",
+   "d": "2027 Jun",
+   "u": "https://doi.org/10.1016/j.synbio.2026.11.010"
+  },
+  {
+   "t": "High-level production of β-elemene in Komagataella phaffii via PLM-assisted engineering of germacrene A synthase and efflux enhancement.",
+   "j": "Synth Syst Biotechnol",
+   "d": "2027 Jun",
+   "u": "https://doi.org/10.1016/j.synbio.2026.11.009"
+  },
+  {
+   "t": "Mechanistic investigation of Zhuanggu Zhitong Capsule in osteoporosis based on network pharmacology, preliminary experiment, and genetic causal inference.",
+   "j": "Biochem Biophys Rep",
+   "d": "2027 Mar",
+   "u": "https://doi.org/10.1016/j.bbrep.2026.102918"
+  },
+  {
+   "t": "Association analysis of HELQ expression with immune infiltration and clinicopathological features in liver cancer.",
+   "j": "Oncol Rep",
+   "d": "2027 Feb",
+   "u": "https://doi.org/10.3892/or.2026.9243"
+  },
+  {
+   "t": "Pan‑cysteine cathepsin inhibition aggravates adenine‑induced nephropathy and is associated with lysosomal dysfunction and tubular incipient senescence: Evidence from experimental models.",
+   "j": "Int J Mol Med",
+   "d": "2027 Feb",
+   "u": "https://doi.org/10.3892/ijmm.2026.6087"
+  },
+  {
+   "t": "[Corrigendum] MicroRNA‑4284 promotes gastric cancer tumorigenicity by targeting ten‑eleven translocation 1.",
+   "j": "Mol Med Rep",
+   "d": "2027 Feb",
+   "u": "https://doi.org/10.3892/mmr.2026.14102"
+  },
+  {
+   "t": "RNA‑binding protein ELAVL1 is essential for homologous recombination repair in BRAF V600E‑mutated colorectal cancer cells.",
+   "j": "Oncol Rep",
+   "d": "2027 Feb",
+   "u": "https://doi.org/10.3892/or.2026.9241"
+  },
+  {
+   "t": "Network pharmacology and molecular docking-based prediction of molecular target and signaling pathways of piperine in the treatment of Parkinson disease.",
+   "j": "Indian J Pharmacol",
+   "d": "2027 Jan 1",
+   "u": "https://doi.org/10.4103/ijp.ijp_832_25"
+  }
+ ],
+ "news": [
+  {
+   "t": "Airfield Bio comes out of stealth with a $285M Series A",
+   "s": "Led by RA Capital and Forbion; developing antibody AB-6725 for COPD and asthma.",
+   "d": "2026-12-18",
+   "u": "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more",
+   "src": "TechStartups"
+  },
+  {
+   "t": "Biowings Therapeutics raises a RMB 100M+ seed for AI protein engineering",
+   "s": "Led by Qiming Venture Partners; AI-assisted therapeutic protein design.",
+   "d": "",
+   "u": "https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/",
+   "src": "Pulse 2.0"
+  }
+ ],
+ "jobs": []
+}

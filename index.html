@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biotech morning dashboard</title>
+<meta name="claude:search" content="A daily morning dashboard for a biotech student focused on computational biology, bioinformatics and biophysics. It shows startup funding news, the newest bioRxiv preprints, upcoming conferences with countdowns, internship deadlines and quick learning bits. Sky-blue header band with section cards below, like a personal news briefing or start page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4f8fb,#0b1726);--card:light-dark(#fff,#12233a);--ink:light-dark(#10223a,#e8f0f8);
+--mut:light-dark(#4d6077,#9fb2c8);--line:light-dark(#dde6ee,#21364f);
+--sky:#4fb3e8;--skyd:light-dark(#1f7fb6,#7cc8f0);--band:light-dark(#4fb3e8,#123a5c);--bandink:light-dark(#0b1d33,#eaf5fd);
+--or:#ff7a1a;--ord:light-dark(#c9530a,#ff9a4d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;font-weight:600;line-height:1.1;margin:0}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:var(--band);color:var(--bandink);padding:28px 0 30px}
+.top{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-end;justify-content:space-between}
+.date{font-size:15px;opacity:.85}
+h1{font-size:clamp(32px,5vw,48px);margin-top:4px}
+.hl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;margin-top:22px}
+.hl a{display:block;background:light-dark(#ffffffd9,#0b1726b3);color:var(--ink);border-radius:14px;padding:14px 16px;text-decoration:none}
+.hl a:hover{outline:2px solid var(--or)}
+.hl b{display:block;font-size:13px;color:var(--ord);font-weight:600;margin-bottom:4px}
+.hl span{font-family:Outfit,sans-serif;font-size:18px;line-height:1.25}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:6px;overflow-x:auto;padding-block:8px}
+nav a{flex:none;text-decoration:none;padding:10px 14px;border-radius:999px;font-weight:500;font-size:15px;color:var(--mut)}
+nav a:hover{background:var(--card);color:var(--ink)}
+main{padding:24px 0 40px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:22px}
+@media(max-width:900px){main{grid-template-columns:minmax(0,1fr)}}
+section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px 22px;scroll-margin-top:70px}
+.full{grid-column:1/-1}
+.sh{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:baseline;justify-content:space-between;margin-bottom:12px}
+h2{font-size:26px}
+.note{font-size:13px;color:var(--mut)}
+.item{padding:12px 0;border-top:1px solid var(--line)}
+.item:first-of-type{border-top:0}
+.item h3{font-size:17px;font-family:Inter,sans-serif;font-weight:600;line-height:1.35}
+.item h3 a{text-decoration:none}.item h3 a:hover{text-decoration:underline;color:var(--skyd)}
+.item p{margin:4px 0 0;color:var(--mut);font-size:15px}
+.meta{font-size:13px;color:var(--mut);margin-top:4px}
+.amt{color:var(--ord);font-weight:600}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+button{font:inherit;cursor:pointer}
+.tab{min-height:44px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);font-size:14px}
+.tab[aria-pressed=true]{background:var(--sky);border-color:var(--sky);color:#0b1d33;font-weight:600}
+button:focus-visible,a:focus-visible{outline:3px solid var(--or);outline-offset:2px}
+.ev{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.ev:first-of-type{border-top:0}
+.cd{text-align:center;border-radius:12px;background:light-dark(#e6f4fc,#183551);padding:8px 4px;align-self:start}
+.cd b{display:block;font-family:Outfit,sans-serif;font-size:24px;line-height:1}
+.cd small{font-size:12px;color:var(--mut)}
+.cd.soon{background:var(--or);color:#1a0d00}.cd.soon small{color:#1a0d00}
+.bar{height:6px;border-radius:3px;background:var(--line);margin-top:8px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--sky)}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:light-dark(#e6f4fc,#183551);color:var(--skyd);margin-right:6px}
+.tag.closed{background:var(--line);color:var(--mut)}
+.tag.due{background:var(--or);color:#1a0d00}
+.bits{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px}
+.bit{border-radius:14px;padding:14px 16px;background:light-dark(#f4f8fb,#0e1d31);border:1px solid var(--line)}
+.bit b{display:block;font-size:13px;color:var(--ord);margin-bottom:4px}
+.bit p{margin:0;font-size:15px}
+.refresh{min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--or);color:#1a0d00;font-weight:600}
+.refresh[disabled]{opacity:.6;cursor:progress}
+.live{font-size:13px;color:var(--mut)}
+.live i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mut);margin-right:6px;vertical-align:middle}
+.live.on i{background:#2bb673}
+footer{padding:0 0 40px;font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:no-preference){.hl a{transition:transform .15s}.hl a:hover{transform:translateY(-2px)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="date" id="today">Good morning</div>
+        <h1 id="greet">Your biotech morning brief</h1>
+      </div>
+      <div class="note" id="rstat" style="color:inherit;opacity:.85">Loading today's data…</div>
+    </div>
+    <div class="hl" id="hl"></div>
+  </div>
+</header>
+<nav><div class="wrap">
+  <a href="#research">Research</a><a href="#startups">Startups</a><a href="#events">Conferences</a><a href="#internships">Internships</a><a href="#bits">Quick bits</a>
+</div></nav>
+<div class="wrap">
+<main>
+  <section id="research">
+    <div class="sh"><h2>New preprints</h2><span class="live" id="live"><i></i>Updated daily</span></div>
+    <div class="tabs" id="cats"></div>
+    <div id="papers" style="margin-top:10px"></div>
+    <p class="note" style="margin-top:10px">From bioRxiv (preprints, not yet peer reviewed) and PubMed.</p>
+  </section>
+  <section id="startups">
+    <div class="sh"><h2>Startup &amp; funding news</h2><span class="note" id="sstamp">Fierce Biotech, GEN, Endpoints, TechCrunch</span></div>
+    <div id="news"></div>
+  </section>
+  <section id="events">
+    <div class="sh"><h2>Conferences coming up</h2><span class="note">Countdown from today</span></div>
+    <div id="evs"></div>
+  </section>
+  <section id="internships">
+    <div class="sh"><h2>Internships &amp; fellowships</h2>
+      <div class="tabs" id="reg"></div></div>
+    <div id="jobs"></div>
+  </section>
+  <section id="bits" class="full">
+    <div class="sh"><h2>Quick bits</h2><span class="note">Changes every day</span></div>
+    <div class="bits" id="bitlist"></div>
+  </section>
+</main>
+</div>
+<footer><div class="wrap">Updated every morning at 6:00 AM IST by a GitHub Action. Conferences and the starred internships are edited by hand in index.html. Always confirm deadlines on the official page.</div></footer>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safe=u=>/^https:\/\//.test(u||'')?u:'#';
+const now=new Date();const today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+const pd=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const days=s=>Math.round((pd(s)-today)/864e5);
+const fmt=s=>pd(s).toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'});
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch{return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch{}}};
+
+$('today').textContent=now.toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+const h=now.getHours();$('greet').textContent=(h<12?'Good morning':h<17?'Good afternoon':'Good evening')+', Aditya';
+
+/* ---------- snapshot data (checked 20 Dec 2026) ---------- */
+let startups=[
+ {t:'Airfield Bio comes out of stealth with a $285M Series A',s:'Led by RA Capital and Forbion. Developing AB-6725, an antibody for airway inflammation in COPD and asthma; a Phase 2b COPD study is planned.',amt:'$285M',d:'18 Dec 2026',u:'https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more'},
+ {t:'Biowings Therapeutics raises a RMB 100M+ seed for AI protein engineering',s:'Led by Qiming Venture Partners. Uses AI-assisted design to engineer therapeutic proteins for autoimmune disease, oncology and gene therapy tools. Founded March 2026.',amt:'~$14.5M',d:'Dec 2026',u:'https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/'},
+ {t:'Talus Bio lands $14M for AI that drugs "floppy" proteins',s:'Seattle startup targeting intrinsically disordered proteins, a big class of hard-to-drug targets. A good one to read alongside biophysics coursework.',amt:'$14M',d:'2026',u:'https://www.geekwire.com/2026/seattle-startup-talus-bio-lands-14m-for-ai-that-targets-floppy-hard-to-drug-proteins/'},
+ {t:'Lila Bio gets a $3.65M grant for AI-designed proteins',s:'Applying de novo protein design to pulmonary hypertension.',amt:'$3.65M',d:'2026',u:'https://www.geekwire.com/2026/lila-bio-lands-3-65m-grant-to-fight-pulmonary-hypertension-with-ai-designed-proteins/'},
+ {t:'Chai Discovery raises a $400M Series C',s:'The OpenAI-backed molecule-design company behind the Chai structure models keeps scaling up.',amt:'$400M',d:'Jul 2026',u:'https://thenextweb.com/news/chai-discovery-400m-series-c-ai-drug-discovery'}
+];
+const papersSnap={pubmed:[],
+ bioinformatics:[
+  ['10.64898/2026.12.16.774509','Probata: benchmarking protein language models for protein retrieval using experimentally supported activities','Vaaben, Sommer','2026-12-17'],
+  ['10.64898/2025.12.30.695181','Rapid and consistent clustering of millions of genomes highlights the diversity of prokaryotic life','von Wachsmann … Lees, Finn','2026-12-17'],
+  ['10.64898/2026.12.16.774690','Dose moves the output, not the accuracy: a pre-registered in-domain test of a cell-perturbation foundation model','Dong et al.','2026-12-17'],
+  ['10.64898/2026.11.07.765075','Statistical significance testing for spatial domain detection in spatial transcriptomics','Wang et al.','2026-12-17'],
+  ['10.64898/2026.12.02.770721','Translating virtual cells into drug discovery: a regulatory-program-based cell state language for target identification','Liu et al.','2026-12-17'],
+  ['10.64898/2026.12.11.773385','empiROAR: a next-generation toolkit for biobank-scale genetic studies','Jakubosky et al.','2026-12-17']],
+ biophysics:[
+  ['10.64898/2026.06.10.731383','MAHLER: integrating metadynamics and inverse folding to predict antibody-antigen kinetics','Teng … Tiwary','2026-12-17'],
+  ['10.64898/2026.12.16.774517','Single-molecule visualization of transcription-replication conflicts reveals orientation-dependent stalling and recovery','Nagae et al.','2026-12-17'],
+  ['10.64898/2026.12.17.774520','Real-time imaging of single receptor-cargo entry into a biomimetic peroxisomal pore','Wang … Dekker','2026-12-17'],
+  ['10.64898/2026.12.16.774507','Pore blockade as a mutation-agnostic strategy for TRPV4 channelopathies','Wang et al.','2026-12-17'],
+  ['10.64898/2026.12.15.774436','3D chemical imaging by oblique light-sheet nonlinear optical microscopy','Lee et al.','2026-12-17']],
+ 'systems biology':[],'synthetic biology':[]
+};
+const events=[
+ {n:'PSB 2027 · Pacific Symposium on Biocomputing',w:'Big Island of Hawaii, USA',s:'2027-01-03',e:'2027-01-07',u:'https://psb.stanford.edu/'},
+ {n:'ISMB/ECCB 2027 proceedings deadline',w:'Paper submissions for ISMB 2027',s:'2027-01-14',u:'https://conferences.databio.org/',dl:1},
+ {n:'Biophysical Society 71st Annual Meeting',w:'Pennsylvania Convention Center, Philadelphia',s:'2027-02-20',e:'2027-02-24',u:'https://www.biophysics.org/2027meeting/general-info'},
+ {n:'ISCB UK 2027: Biology in the Age of AI',w:'University of Strathclyde, Glasgow',s:'2027-04-20',e:'2027-04-22',u:'https://easychair.org/cfp/iscbuk2027'},
+ {n:'RECOMB 2027',w:'Toronto, Canada',s:'2027-05-17',e:'2027-05-20',u:'https://easychair.org/cfp/RECOMB2027'},
+ {n:'ISMB/ECCB 2027',w:'Copenhagen, Denmark · the biggest comp-bio meeting of the year',s:'2027-07-18',e:'2027-07-22',u:'https://easychair.org/cfp/ismbeccb2027'}
+];
+let jobs=[
+ {n:'JNCASR Summer Research Fellowship (SRFP) 2027',r:'India',w:'UG and master\'s science students; two months of research at JNCASR Bengaluru.',dl:'2027-01-31',u:'https://www.jncasr.ac.in/fandeprogrammes'},
+ {n:'NGSF Internship Program 2027',r:'India',w:'Life-science internship by Next Gen Scientists Foundation. Check the post for dates and fees.',u:'https://www.biotecnika.org/2026/12/ngsf-internship-program-2027/'},
+ {n:'NII short-term training 2027',r:'India',w:'Short-term lab training at the National Institute of Immunology, New Delhi.',u:'https://www.biotecnika.org/2026/10/nii-short-term-training-2027/'},
+ {n:'Science Academies SRFP 2027 (IAS–INSA–NASI)',r:'India',w:'The big two-month summer fellowship. This cycle has closed; it reopens around September, so plan for next year.',dl:'2026-11-30',u:'https://www.biotecnika.org/2026/11/ias-summer-research-fellowship-2027/'},
+ {n:'FAST-SF 2027 (IAS–INSA–NASI)',r:'India',w:'For BSc 2nd-year students in selected states. Closed for this cycle; keep it on your radar.',dl:'2026-11-30',u:'https://www.biotecnika.org/2026/11/fast-sf-2027-summer-fellowship-2/'},
+ {n:'MSK Computational Biology Summer Program',r:'Global',w:'Memorial Sloan Kettering, New York. Check citizenship eligibility before applying.',u:'https://www.mskcc.org/education-training/summer-scientific-undergraduate-programs/computational-biology-summer-program-cbsp'},
+ {n:'UCLA Bruins-in-Genomics summer program',r:'Global',w:'Genomics and bioinformatics summer research at UCLA. Check eligibility.',u:'https://qcb.ucla.edu/application'}
+];
+const bits=[
+ ['Practice','Solve one Rosalind bioinformatics problem before class. Start with "Counting DNA Nucleotides".','https://rosalind.info/problems/list-view/'],
+ ['Explore','Look up any protein you study in the AlphaFold Protein Structure Database and check its pLDDT confidence.','https://alphafold.ebi.ac.uk/'],
+ ['Read','Ten Simple Rules collection in PLOS Comp Bio: short guides on doing research well.','https://collections.plos.org/collection/ten-simple-rules/'],
+ ['Ask','Biostars is the Q&A forum for bioinformatics. Search there before you get stuck for an hour.','https://www.biostars.org/'],
+ ['Learn','The Galaxy Training Network has free hands-on tutorials from RNA-seq to protein structure.','https://training.galaxyproject.org/'],
+ ['Browse','The PDB Molecule of the Month explains one structure in plain language each month.','https://pdb101.rcsb.org/motm/motm-by-date'],
+ ['Code','Biopython tutorial: parse a FASTA file and translate a sequence in ten lines.','https://biopython.org/docs/latest/Tutorial/']
+];
+const facts=[
+ ['Number of the day','5 million+ high-quality bacterial genome and metagenome assemblies now exist, which is why fast clustering tools matter.','https://doi.org/10.64898/2025.12.30.695181'],
+ ['Paper pick','A physics-based fingerprint (mAbCIF) predicts antibody viscosity better than deep-learning baselines (mAbs, Dec 2026, via PubMed).','https://doi.org/10.1080/19420862.2026.2773817'],
+ ['Trend','Cell-perturbation "virtual cell" foundation models are getting their first careful stress tests on bioRxiv this month.','https://doi.org/10.64898/2026.12.16.774690']
+];
+
+/* ---------- render ---------- */
+function renderNews(){
+ $('news').innerHTML=startups.map(x=>`<div class="item"><h3><a href="${esc(safe(x.u))}">${esc(x.t)}</a></h3><p>${esc(x.s)}</p><div class="meta">${x.amt?`<span class="amt">${esc(x.amt)}</span> · `:''}${esc(x.d)}</div></div>`).join('');
+}
+let cat='bioinformatics',papers=structuredClone(papersSnap);
+const cats=['bioinformatics','biophysics','systems biology','synthetic biology'];const tabs=[...cats,'pubmed'];
+function renderCats(){$('cats').innerHTML=tabs.map(c=>`<button class="tab" type="button" data-c="${c}" aria-pressed="${c===cat}">${c==='pubmed'?'PubMed':c[0].toUpperCase()+c.slice(1)}</button>`).join('')}
+function renderPapers(){
+ const l=papers[cat]||[];
+ $('papers').innerHTML=l.length?l.slice(0,8).map(([doi,t,a,d,u])=>`<div class="item"><h3><a href="${esc(u?safe(u):'https://doi.org/'+doi)}">${esc(t)}</a></h3><div class="meta">${esc(a)} · ${esc(d)}</div></div>`).join(''):'<p class="note">Nothing new in this category in the last few days.</p>';
+}
+function renderEvents(){
+ const l=events.filter(x=>days(x.e||x.s)>=0);
+ $('evs').innerHTML=l.map(x=>{const n=days(x.s);const live=n<=0;const soon=n<=21;
+  return `<div class="ev"><div class="cd${soon?' soon':''}"><b>${live?'Now':n}</b><small>${live?'on':n===1?'day':'days'}</small></div><div><h3 style="font-size:17px;font-family:Inter,sans-serif">${x.dl?'<span class="tag due">Deadline</span>':''}<a href="${esc(safe(x.u))}" style="text-decoration:none">${esc(x.n)}</a></h3><div class="meta">${esc(fmt(x.s))}${x.e?' – '+esc(fmt(x.e)):''} · ${esc(x.w)}</div><div class="bar"><i style="width:${Math.max(4,100-Math.min(100,n/2))}%"></i></div></div></div>`}).join('')||'<p class="note">No upcoming events in the list.</p>';
+}
+let reg=store.get('bt-region')||'All';
+function renderJobs(){
+ $('reg').innerHTML=['All','India','Global'].map(r=>`<button class="tab" type="button" data-r="${r}" aria-pressed="${r===reg}">${r}</button>`).join('');
+ const l=jobs.filter(j=>reg==='All'||j.r===reg).map(j=>({...j,n2:j.dl?days(j.dl):null})).sort((a,b)=>(a.n2!=null&&a.n2<0)-(b.n2!=null&&b.n2<0)||(a.n2??999)-(b.n2??999));
+ $('jobs').innerHTML=l.map(j=>{const st=j.n2==null?'<span class="tag">Deadline: see link</span>':j.n2<0?'<span class="tag closed">Closed</span>':`<span class="tag${j.n2<=30?' due':''}">${j.n2} days left · ${esc(fmt(j.dl))}</span>`;
+  return `<div class="item"><h3><a href="${esc(safe(j.u))}">${esc(j.n)}</a></h3><p>${esc(j.w)}</p><div class="meta"><span class="tag">${esc(j.r)}</span>${st}</div></div>`}).join('');
+}
+function renderBits(){
+ const doy=Math.floor((today-new Date(today.getFullYear(),0,0))/864e5);
+ const pick=[bits[doy%bits.length],bits[(doy+3)%bits.length],...facts];
+ $('bitlist').innerHTML=pick.map(([k,t,u])=>`<div class="bit"><b>${esc(k)}</b><p>${esc(t)} <a href="${esc(safe(u))}">Open</a></p></div>`).join('');
+}
+function renderHL(){
+ const p=(papers.bioinformatics||[])[0],s=startups[0],e=events.find(x=>days(x.s)>=0),j=jobs.find(x=>x.dl&&days(x.dl)>=0);
+ const c=[];
+ if(p)c.push(['Top preprint',p[1],'https://doi.org/'+p[0]]);
+ if(s)c.push(['Startup news',s.t,s.u]);
+ if(j)c.push([`Apply · ${days(j.dl)} days left`,j.n,j.u]);
+ else if(e)c.push([`In ${days(e.s)} days`,e.n,e.u]);
+ $('hl').innerHTML=c.map(([k,t,u])=>`<a href="${esc(safe(u))}"><b>${esc(k)}</b><span>${esc(t)}</span></a>`).join('');
+}
+function all(){renderNews();renderCats();renderPapers();renderEvents();renderJobs();renderBits();renderHL()}
+
+all();
+$('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;renderCats();renderPapers()});
+$('reg').addEventListener('click',e=>{const b=e.target.closest('[data-r]');if(!b)return;reg=b.dataset.r;store.set('bt-region',reg);renderJobs()});
+fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+ for(const c of cats)if(d.papers?.[c]?.length)papers[c]=d.papers[c];
+ if(Array.isArray(d.pubmed)&&d.pubmed.length)papers.pubmed=d.pubmed.map(x=>['',x.t,x.j,x.d,x.u]);
+ if(Array.isArray(d.news)&&d.news.length)startups=d.news.map(x=>({t:x.t,s:x.s,amt:'',d:(x.d?fmt(x.d):'')+(x.src?' · '+x.src:''),u:x.u}));
+ if(Array.isArray(d.jobs)){const names=new Set(jobs.map(j=>j.n));jobs=jobs.concat(d.jobs.filter(j=>!names.has(j.n)).map(j=>({n:j.n,r:'India',w:(j.w||'')+(j.d?' Posted '+fmt(j.d)+'.':''),u:j.u})))}
+ const u=d.updated?new Date(d.updated.replace('Z',':00Z')):null;
+ $('rstat').textContent=u&&!isNaN(u)?'Data updated '+u.toLocaleString('en-IN',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}):'';
+ $('live').className='live on';all();
+}).catch(()=>{$('rstat').textContent='Showing the built-in snapshot.'});
+}
+</script>
+</body>
+</html>
