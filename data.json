@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:09Z",
+ "updated": "2026-12-20T20:16Z",
  "papers": {
   "bioinformatics": [
    [
@@ -302,18 +302,39 @@
  ],
  "news": [
   {
-   "t": "Airfield Bio comes out of stealth with a $285M Series A",
-   "s": "Led by RA Capital and Forbion; developing antibody AB-6725 for COPD and asthma.",
+   "t": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+   "s": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. T…",
    "d": "2026-12-18",
-   "u": "https://techstartups.com/2026/12/18/startup-funding-news-today-december-18-2026-airfield-bio-ellipsis-health-vertical-more",
-   "src": "TechStartups"
+   "u": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+   "src": "GEN"
   },
   {
-   "t": "Biowings Therapeutics raises a RMB 100M+ seed for AI protein engineering",
-   "s": "Led by Qiming Venture Partners; AI-assisted therapeutic protein design.",
-   "d": "",
-   "u": "https://pulse2.com/biowings-therapeutics-raises-over-rmb-100-million-about-14-5-million-seed-round-for-ai-protein-engineering/",
-   "src": "Pulse 2.0"
+   "t": "Immunai, Crohn’s & Colitis Foundation Partner to Create Single-Cell IBD Map",
+   "s": "The collaboration aims to generate what the partners claim will be the largest single-cell inflammatory bowel disease dataset to deepen understanding of the cellular and molecular mechanisms underlying the condition and…",
+   "d": "2026-12-17",
+   "u": "https://www.genengnews.com/topics/omics/immunai-crohns-colitis-foundation-partner-to-create-single-cell-ibd-map/",
+   "src": "GEN"
+  },
+  {
+   "t": "Pneumococcal Gene Discoveries Reveal New Ways to Increase Antibiotic Sensitivity and Effectiveness",
+   "s": "Using CRISPRi-seq technology, researchers studied how different variants of pneumococcus respond to antibiotics, revealing shared weak spots that could guide the development of treatments to make these bacteria more sen…",
+   "d": "2026-12-16",
+   "u": "https://www.genengnews.com/topics/infectious-diseases/pneumococcal-gene-discoveries-reveal-new-ways-to-increase-antibiotic-sensitivity-and-effectiveness/",
+   "src": "GEN"
+  },
+  {
+   "t": "Using Wearable Tech and AI to Model Biologics Production",
+   "s": "Technology firm Fourplus Immersive and CGT contractor eXmoor Pharma will use wearable technology and AI to model how advanced medicines are manufactured. They will be used to train and support operators to improve consi…",
+   "d": "2026-12-16",
+   "u": "https://www.genengnews.com/topics/bioprocessing/using-wearable-tech-and-ai-to-model-biologics-production/",
+   "src": "GEN"
+  },
+  {
+   "t": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+   "s": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway.",
+   "d": "2026-12-15",
+   "u": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
+   "src": "TechCrunch Biotech"
   }
  ],
  "jobs": []
