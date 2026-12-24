@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:32Z",
+ "updated": "2026-12-24T14:59Z",
  "papers": {
   "bioinformatics": [
    [
@@ -737,19 +737,33 @@
    "u": "https://doi.org/10.36721/PJPS/2026.40.16912.1"
   },
   {
-   "t": "Human-mouse divergence of IL-11 and its association with human mental health.",
-   "j": "Brain Behav Immun Health",
+   "t": "METTL5/IGF2BP2 axis regulates EFNA3 m⁶A modification to inhibit ferroptosis in papillary thyroid carcinoma.",
+   "j": "Cytotechnology",
    "d": "2027 Feb",
-   "u": "https://doi.org/10.1016/j.bbih.2026.101422"
+   "u": "https://doi.org/10.1007/s10616-026-01133-1"
   }
  ],
  "news": [
+  {
+   "t": "Pakistan, China Explore AI and Genomics Research Cooperation",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFFJVzZKbmh5ek1JbDBhRFN2MGZFY3lzTnVnYnN4OTFDSG9qMjAwN1AxRVhIT0h5cWpyc0FqaGtNY05PSWlHeVR4TXJ0MmhDdEpwdkVwVTZNNnVrUmZmWjBHWmZyZ0hmb21YZWJvSTU5MVVzZXNwYlh4STVTLVBfcjh0anpZR2FycG5tdkJB?oc=5",
+   "src": "The Daily CPEC"
+  },
   {
    "t": "Dong-A ST joins Lilly’s AI drug discovery network as Korean participation grows",
    "s": "",
    "d": "2026-12-24",
    "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1TTkdRLVBrcVlxbmtha2FxQ2xBN2kxMDZuWmpVc2ttZWcwcFBFY1BFUlRJcnhicUZkMjZXd1VGV0lhLW9JZ05uUGQ2RWU1R20xa3NjSlBZQktkM0tubTRWQy1heG5INzktY2Y2bXRR0gFyQVVfeXFMUG03emRfMFN1R19TSVNybmk1c205TXE5elRUZ0JwZXRwNUV2OS12ZUZsMmN6UzRvaVRMdk1JRWNmOVBTQ3JBRHRMczhJeU1fZjN4dk5zdElwNUlsQnRHZ2lrZTdzWTVQR0pqdXhXaWNjSHp3?oc=5",
    "src": "Korea Biomedical Review"
+  },
+  {
+   "t": "Korean drugmaker Dong-A ST joins Lilly AI drug discovery platform",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wVmRYTWxQd21IR093QUhDZ2tHM3FfSTlyMDJOQzhxTjBuRXVXdk9nMWdKVjN6a3piVkc4dTFnc21fcGJJSVVkU3BBeVFoNXdTMEJsd0ltUmZMWGkySFBhbndyWDNtdy1qMm9Za0Y4dzJyd1VsN1g4?oc=5",
+   "src": "더파마뉴스"
   },
   {
    "t": "Dong-A ST Joins Eli Lilly's AI Drug Discovery Platform TuneLab",
@@ -769,7 +783,7 @@
    "t": "AI Drug Discovery Era Sparks Race for Lab Infrastructure",
    "s": "",
    "d": "2026-12-24",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fUVNtZkhNUnRCNi1vSFUxVXVjbm5CT01kWm5PYTBIQlZDOXpkYklpMTJMa0JXb2VNalBzUmNOcHpTZ0VfN0pQeGkyZmdkMEZweS1XTnpBVGNROG5OenMyTlN1RWpOMHVRSFNjUnhUQ2dZcVU?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SWl9laVFkQnpoRjh1Z05fMWpVbExvX2xlVHNYUzNYNDFsSmxsaFBrUlRHRkJzdzV4OGN6VkIzdUN6NkhqeUxOTlI4UW9XQ1RlWFUtWnVZd3VINmUzcE5qczY5X3Q?oc=5",
    "src": "아시아경제"
   },
   {
@@ -920,13 +934,6 @@
    "src": "STAT"
   },
   {
-   "t": "STAT+: HHS watchdog probes Epic over information blocking",
-   "s": "In this edition of STAT Health Tech: HHS watchdog looking into Epic's alleged information blocking, paying for AI tools in medicine, and more.",
-   "d": "2026-12-22",
-   "u": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
-   "src": "STAT"
-  },
-  {
    "t": "Scientists turn ordinary gut bacteria into longevity boosters for fruit flies",
    "s": "The term \"bacteria\" evokes images of infection and disease, but there are billions of friendly ones living in our guts that aid the immune system in fighting illness and prevent invasion by harmful bacteria. The chemica…",
    "d": "2026-12-22",
@@ -946,53 +953,32 @@
    "d": "2026-12-22",
    "u": "https://news.google.com/rss/articles/CBMigANBVV95cUxQOE9oSW4wWWZ5OFBzVnpFSmwxeXdtaGxveDVLOEptSUlMeFlHQzlPQUVjelBPQTRjOGE2aVBXcVctLWYtOUJpV2FzVkUxMFFEYXpaZUs5MjZjOUFSMmJRUXdtaFZXT2FPUmhLNGNzTXFfS0tQX3JHUV9CRkhFTllFdjFuTkV0RWlPVmpabDFleVd0ZVNpYWZaNlRWcW95bi1hU1hZcS1ua3ViWmtXclF5dWRVZjRrRFdOZTZvMGl6VkFDcG0tUFdfTV9zMkxCLTJLRjlpMzhKZTNzbnZ3LUhZRjFDaGNxNEh6MEtGS1FYWkFibkRVbTJQSERZaVU3WkswNWNOS2dtcS1TQ29nZDFXODM5N1U5VDhSUGZUcUZ6NnhPakFKeTNKeU1saU9iQkk3Ni13Z2hwTnJrUlRZQkhBZENMLW01azJlZ0ZXenlqVjhONXpEckFHQVFQQlFBdVNEbzdrQUxzVzVwSW1RVXhpOC02VDZrY0hwS0pqZHl4S1bSAYYDQVVfeXFMT3R6dkJrTFF2T3R5TWROSkgxc3pLMUdkVk1FMFhYX253Yk8wNEYtTmw2Yl9fMDM0b1Y0LVIwN2NzNWJQZTl5OURMNE9HWDh2WXhQNXo2RFEzTXV4S0UzdXBEeVcwNzluRC0yblE2eUZhRHhvYmhxLVdrbjM4cWtYWVpWdVJKZGtuVmVxcldMUWtNRGxLTVdVTHVxYjg0R09ndWlQamxjOHh2ZGNPVF9mTVpVSW4xaUFwQzhmRXlFQ3Uzc0tadWNfMDZmaURVODh0bFBERmZLUEllU2E1cm43aUN4Q092M2NDb3BKSFJGUGlEVXFRY2V6a090YXhRSXdOVU10SGJnWlNYamtEejhQekZhaml6YmJOSk9JSUR1VjdKQmpBLW8wc0VSVTNZdktMMXcwYjJZRGJjcjFJVUE4Ym56T3JTRlRMTHlHREI2ZXpfMksxbTdfa0N5NlAwYk5GMzdxbTVEU0FQXy1NamdKdVQ3S1B5emR5bTJUUG5fT0V0N1hPeWJB?oc=5",
    "src": "The Times of India"
-  },
-  {
-   "t": "Insilico Medicine rolls out closed-loop AI drug discovery system, setting sights on cyclic peptides",
-   "s": "",
-   "d": "2026-12-22",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB2ZFo4MVJnZ2x5ZU1Eell1bDktSUhGaVJRMFpGSndaeE1rWDdRUmMwUXUtRlhVUEUwNlk5OFRTRy1TbzktYnpCTGRjdVRUWUs3amc4?oc=5",
-   "src": "FirstWord Pharma"
   }
  ],
  "jobs": [
   {
-   "n": "Life Sciences Summer Internship 2027 at CSIR-IICB | Apply Online",
-   "w": "Life Sciences Summer Internship 2027 at CSIR-IICB CSIR–Indian Institute of Chemical Biology (CSIR-IICB), Kolkata, invites eligible life sciences students to apply for the CSIR IICB Summer Internship and Dissertation Pro…",
-   "d": "2026-12-23",
-   "u": "https://www.biotecnika.org/2026/12/csir-iicb-summer-internship-2027/",
+   "n": "BioTecNika Times 24.12.2026: Multiple Research Jobs at WII, CSIR-IICB & Enveda Internship, Neuberg Diagnostics Freshers Jobs, FREE Govt Jobs Career Guide & More",
+   "w": "BioTecNika Times | Online | Bangalore BioTecNika Times For bioscience professionals and biotech industry updates Hi {{name}}, Here are the latest posts from BioTecNika Times. We kept this edition short, text-first, and …",
+   "d": "2026-12-24",
+   "u": "https://www.biotecnika.org/2026/12/biotecnika-times-24-12-2026-multiple-research-jobs-at-wii-csir-iicb-enveda-internship-neuberg-diagnostics-freshers-jobs-free-govt-jobs-career-guide-more/",
    "src": "Biotecnika"
   },
   {
-   "n": "DMPK Internship at Enveda | BTech Biotechnology Graduates Eligible",
-   "w": "DMPK Intern – Hyderabad Enveda is hiring for a DMPK internship with its Discovery DMPK team in Hyderabad. The role is temporary and on-site. Final-year B.Tech Biotechnology students or those with related life-science de…",
-   "d": "2026-12-23",
-   "u": "https://www.biotecnika.org/2026/12/dmpk-internship-enveda-hyderabad/",
-   "src": "Biotecnika"
-  },
-  {
-   "n": "Research Internship at Enveda | B Tech Biotechnology Graduates Eligible",
-   "w": "Research Intern, Biology – Hyderabad The Enveda Research Internship is a six-week temporary, on-site Research Intern in Biology position in Hyderabad. Candidates should be pursuing or have recently completed a B.Tech in…",
-   "d": "2026-12-23",
-   "u": "https://www.biotecnika.org/2026/12/enveda-research-internship-hyderabad/",
-   "src": "Biotecnika"
-  },
-  {
-   "n": "Student Internship Job at CSIR-CIMAP, Lucknow | Earn Rs 5,000 Monthly Stipend, Apply Online Here",
-   "w": "Student Internship at CSIR-CIMAP, Lucknow | Rs 5,000 Monthly Stipend CSIR-Central Institute of Medicinal and Aromatic Plants (CSIR-CIMAP), Lucknow invites postgraduate science students for one CSIR CIMAP internship posi…",
-   "d": "2026-12-23",
-   "u": "https://www.biotecnika.org/2026/12/csir-cimap-internship-2027/",
-   "src": "Biotecnika"
-  },
-  {
-   "n": "Scientist I Job at Mondelēz International | Apply Now",
-   "w": "Scientist I, PLM S4HANA at Mondelēz International The Mondelēz Scientist I role supports R&D systems testing. It is a full-time, fixed-term position with Mondelēz International through 31 March 2028 in Thane, Wroclaw, o…",
-   "d": "2026-12-22",
-   "u": "https://www.biotecnika.org/2026/12/mondelez-scientist-i-role-plm-s4hana-india/",
+   "n": "Perambalur Forest Office Intern Naturalist | M.Sc Botany / Zoology / Wildlife Biology, Rs 31,100 per Month, Apply by 6 Jan",
+   "w": "Nature Conservation Practitioner (Intern Naturalist) at District Forest Office, Perambalur The Intern Naturalist job at the District Forest Office, Perambalur, Tamil Nadu involves engaging one Nature Conservation Practi…",
+   "d": "2026-12-24",
+   "u": "https://www.biotecnika.org/2026/12/perambalur-forest-office-intern-naturalist-job-2027/",
    "src": "Biotecnika"
   }
  ],
  "india_news": [
+  {
+   "t": "AI, biotech research could pose new disease risks; WHO maps four possible futures",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLW1RVS1sRUdIVXhhLWtVV0hqNExpWVVqdEltV2lXWGd2Uk9LVzBmdk5aNVUwblFFclZmYnJYMmtia3M1QXVMem5qbG1kMXN1Q1VGdFhyVmVNTTBkV1NhcjBCVmdZbTJxaXVUeFlkMG9LcU5LWHFvVzBxdUNDeWJjd0d3ek9vbGsweWkzdXE5UWs5NE1sc1Q3MVJBdWxaS01iMDhIT3NGLWxldGk5ZVJJd3ZqRkF0OW9IV3hIU2hjLXZhTU4zTmFzYXpNT0FlSzBOYUdINkVZUGdQMkNSSXVIVNIB5gFBVV95cUxOWWljZVpCbDdvcUVwdEFjWFJIWFlhbjlWMU1iYzZ6TlpNSmpZaFdzNWlDRFNINlFLajdnYU51MDdfTTJrcDYza1o1aVlaVW9DSDMwXzQzZlBUSlphQ25QMmpnbGZ0aXdwX1dRbE5HYnFLNEFWYzMzUl9SWkk2OUxSUFRPZjY0R3k1MjJEWEVfUDNHMC1rNEhQTE1TTzR3VW5USWdZS2RvQVNEcVlNTVlxOHdzajJSZ3RjeVgzc1lBV2VzNXBadkxhVkVoUXpkaUxnWDFsQXVRSXlzcDJ4MFdpcnh0WkU0Zw?oc=5",
+   "src": "The Times of India"
+  },
   {
    "t": "India seeks US investment in biotech startups",
    "s": "",
@@ -1001,11 +987,32 @@
    "src": "Medical Buyer"
   },
   {
-   "t": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh",
+   "t": "Japan wants 21,000 Indian students: Could its worker shortage open new study routes?",
    "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3FYWUVhM0ZuRlRrZFhlTlBWZEdrNnYtV3dSQ3VrRWZGMWlldHoxTjhyRWF0VVFCbjIyUVkxQ1V0djlZUmpGRC0xOGlpenpfMkZNLXNKUHJPZHdtSmVld29kWjFxaFJ5WmtsS085MlRRemNrNS1JMnA0YkNHVXFWRENDSUpJQk1PZFZpeXlMNU5fN1hyaERaUlgxeTNtYXp4MnBGYk53VmRwT2JOYmdmWFN5dWlNM0RhM3Z6cHp3NllHQQ?oc=5",
-   "src": "DD News"
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNc2s1Z1ZvZVMtYV82UG9lcHZvdDduenFNQnM3TFhwU1dHWXl6TzFFMVl6NkVFU0phWmpJR21pVmh6Y2RLbGRNZzNmemc2S3pZRUZWc2F0MmVnZVlpT2NmcWE4SF9TMlpNUmxGclZsMWtDemFnTkxrc3BrOVA0Nno3MVhCTEd4d1ZpalYtbm1YSnpBSkNtakFWbjVFSDVrS25kUUw0clM3Z3lvdjRDZUVXZ1JIRW8tQV9tU2FuR0JYZGJPWUx3ZVk3aVh5VXA4azY4aTcwakQ1WE1TWDN1TnN2bFY3UlYtUFphTk81WDRobjJqVGc5MjMwdXNR0gH_AUFVX3lxTFAtTlJTUjJ5bEVBaloyVnFmdVFLV2FWWGJpVFY5VUNQbkdPeEhEWGRmRHkwWGJvOWFVNkRVTzRJNWZlLWlobkJEd0VCWHZmcF9rcEVveTZyMzROTGZJdlM4UjBoRmtrenhmMjV1UkRNTFlRUFBuNExnZkJ5S29nNi0xR0EzVzZ0UElkWE9POXYwOURDb0ZYaFYxZ043MHpiUDF1R3NBNGV5aEtXMnVDRHdfY19VSjhXT1YwX19fYWNwMURjVG1sMUlFNnF6bTBpbGJKdldnbzVaSEM0S3F0NEV2SkZaUlQ3ZVZtWVdLcDVVWUoza0ZhY2hLZTd4cE96WQ?oc=5",
+   "src": "India Today"
+  },
+  {
+   "t": "BaseLaunch Offers Up To CHF 500,000 For Biotech Ventures",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SbnhOcDBacmYxZWhxWUhIRmN1MDNrdVU0N1J6TGEzT2l2UDRHYlc1N0tpRlJJcWpHbFBvTlhRLXZiWV9sUHkxTnp3VnNvdDBBQWVSRldwRkQxcDhYblJLSkRfXzBLMV9qamNUT0k2T2V6WmdUa0pJbnMzUUI?oc=5",
+   "src": "Sahyadri Startups"
+  },
+  {
+   "t": "AYUSHEXCIL and Naturefit Healthtech sign agreement to take AYUSH products to global markets",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakxqU0kzSC00cGdDejhJMThsY243ck5halg0MnlFa1lMNDhPTGNwMmxoOXJvS29CU2lfRjZUbklTdXVfY1FjUWR1UjJwVEsxdUlKMi1uTlBaMlVSN1RabGkwRWlaVjRON2FFRkVEVE8xdnkzWFVQSnBKMHkxV25TMnlWYndkRnlYMFRwdlg1OWtCVWdoZWxhbC1TUHExNUZ3T3pVY1drckRHdFA1d1B1elp4UDFQZGQ4UFp0Sk5feGZfTENIS2ppajhmT29JTUM0V3hHTnhuRVN2Wm8?oc=5",
+   "src": "BioSpectrum India"
+  },
+  {
+   "t": "AIIA-ICANN partners with Kerala Startup Mission to promote Ayurveda startups",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVGRfR24xS2otM2F4UDBDRFdSS2dudkY1NmRnc19tSlZ2WjBkUDViYmtHYi1rU0pfb2MtZzk3WGVoWGFqbkxaUWpzNkVSLWNVa0pSdFN0ZEhhTnZVMGF4VDd1eVA2TmNfeG1VTF8yZmJfQThEaWhEUVBNakt0Y01Fdl9iVjNaQzFkUEpRbDY0NWJIbVBQZlJwRFJiaHRodlZwRkVYdjlzamEwaG5peFRudmt3THFTeG4zN2FSeXgzcTZJYkxjY2lN?oc=5",
+   "src": "BioSpectrum India"
   },
   {
    "t": "India Biotech: From Building at Scale to Owning the Science",
@@ -1013,6 +1020,13 @@
    "d": "2026-12-23",
    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQzNtWk0tN1J1anVBN0p2OFdOUEY0U2RhNGFKM1BQeTByWG9fbmd5OXZfQWRlNGtUOHJzbjIxYmd5U3NvSWlkRTVadnlBX0phR0l5a3VYdHhGY1RRU296MlpuUDlfaVFJd19IV0xJV3VuSHNaQjk3STBVZUc0Smxkc1FCbEJ2Nm1ySG96R3FjNHpYdXZ2el9lMkM4Y0IxM1FDZmZCcjY0WVFKbVZITHV4OQ?oc=5",
    "src": "BioSpectrum India"
+  },
+  {
+   "t": "Shree Ganesh Biotech (India) Ltd. Market Cap – BSE:SHREEGANES",
+   "s": "",
+   "d": "2026-12-23",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1YczBCNzhvOUdRNXk4M2NhY1hiSHpDZ3pmVk8zbmVYamxaaVo5b2xHYmNYMmUyTlVObkoxTFozTjZDTUFRY25TMDN6QkdPVTVpN2g3b0dzaVhYa3RURUktY21pWjhlWExKaDhJYUxGekhxTnBwMk9tcVJRLUhiZw?oc=5",
+   "src": "TradingView"
   },
   {
    "t": "B. Tech Biotechnology Students of SKUAST-K embark on All-India Educational Tour",
@@ -1041,41 +1055,6 @@
    "d": "2026-12-23",
    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbkpmSlptYW5XcTNWYlNSTF8xb3ExQ2g5bmdVOHAzWUFSTW5KaGEtRHpEb3JRRjV2RlZpVnY2TG9kUmZ1dE5DVjNxdkswLXhndnB2S3ZnMGV4ZFlVWm0xR211bl9fZWJsOFBtSUczZFpRVnV6VFIxSnVxZktVeUJONFN6aXRyNVExSlJZbWFldw?oc=5",
    "src": "https://hrtoday.in/"
-  },
-  {
-   "t": "Dr Thomas Breuer Appointed Non-Executive Director at Bharat Biotech",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOFdPZHhaNWtwaTN2NmwyRTdqUXVjQmdQWldUUTlUSm5LMW9YU0gxNHZpVjNoVlk5R0JpcWdOd0hqOWxTQ0I1ZWJ6TWRKSFo4MW9KY1BCQV9SeDQyemRPY05qdWpCVXRvdXYzVDJIaHI4eXoxOUZVRkVkR0xXVldLRThDQWpCU0kyTlhUQTZsRkQ?oc=5",
-   "src": "https://hrtoday.in/"
-  },
-  {
-   "t": "Hyderabad’s Bharat Biotech appoints Sai D Prasad as CEO",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQWhsaW5kTFZMaUI5T3lQaTduT2YwS2xlcGdjN1M3TzlTTHFWWFNRS1R4OTBwRjRsN21vMW50UFRqcTZCeHFFRGZCTnQxTUgza1JGSTRNU3Vob3QzeTI1R3U4WXpYMzhqbS1RSVlzYWRPVWQtQmY3Qy1sTTBSNTR0VUNNY1VMb2VNN2twaFFHQdIBlAFBVV95cUxNb01OaUF2NlZmU2pnTFhnNjNxU1JPRGJ6N1JBMGZaTUxycjljQUktRGh3MzBISjhVdmMtemFfdFRqZUhLdDFZNWZsTi1iaFVaN0FGbDV2VGZRWFdVYlpUUC1vcHFaLXV2SGNfc2hQTlF1N2I4Rmk0QkNOMWUwM3I3d0MyU1ZFMGl5SzJuUVRRUVRZNHUz?oc=5",
-   "src": "The Siasat Daily"
-  },
-  {
-   "t": "Kwatra Seeks US Investment, Research Ties For 10 Indian Biotech Start-Ups",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWJZczg0MTM5b0V4SW1ZYVluM2E5OGRjV2NRTTctX0FEYnlUS3FLMGlDTExKMHVyZjAyRENKUThKaGdPWHJyalpTVUVPbHRiSGVQc21USGozcE9uUE1WbGRoVDJEM0t1MjNVUHJLLV9KWDNkNHRaTjV0aTVUYXZtaWVJSm5DbU1IY1NiMURHWEExR0N0LWo1NmdBTQ?oc=5",
-   "src": "IndiaWest"
-  },
-  {
-   "t": "Bharat Biotech appoints Sai D Prasad as CEO",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd1RMYUk4bjlPVVkwTzdyTE96VTF2anBhaUQzTC0wUE52cFAwdGNDclV6M2hYQzhEZXlwTFBpcnJBZzc5NlYyUnlqWkFLRFhMdUZfYXdVQ1FSc1d2SnFiaW1JMWpZN0l1aHhEOHR3QzhLNmF2YlhyNDVuUDZoWDJGdG9xRVFVSGFNY1VMc3dQQ1E0UV94WlQ0ZVJFdFJnaU9zY2piWXdXMHFkZ2p6clBUbNIBsAFBVV95cUxPd1RMYUk4bjlPVVkwTzdyTE96VTF2anBhaUQzTC0wUE52cFAwdGNDclV6M2hYQzhEZXlwTFBpcnJBZzc5NlYyUnlqWkFLRFhMdUZfYXdVQ1FSc1d2SnFiaW1JMWpZN0l1aHhEOHR3QzhLNmF2YlhyNDVuUDZoWDJGdG9xRVFVSGFNY1VMc3dQQ1E0UV94WlQ0ZVJFdFJnaU9zY2piWXdXMHFkZ2p6clBUbA?oc=5",
-   "src": "ETHRWorld"
-  },
-  {
-   "t": "Takeda eyes Rare disease portfolio expansion, trials for Inflammatory drugs in India",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQzdBd3ZsMFQ4S0MyRkZjZktZdFZLNXpFemNjbUp0Q1BVTEh5ZWRWZEpqN0stT3p5Zk43dkNmcjN2cXdNTWRWN3V6TWpKU0hoYTdidUR0d1FjdUg4Rk9XekVDc3ZwOHV1WUd0a3NrNlBVSXpNYWxTUWZQbWV1UThia3IwaVlOdlhvM293aG5yak1BV2I4VFQ1OENNVldPMWNwb21jTEU2WFRkcml6Y2ZrQS1laUlWa1AtQk9hbHdrT2dNMEtsNXcyNWlieGFmTmVpeTRpX1l3TE4tYkxt0gHiAUFVX3lxTE5xVFRXQ2pwd3AxNkJHdDkzQ3R1Vklib2FfNGlqaW9uMHNWQmJ6enhrYTZTcmFxdHFKcVJySjU3S1dSeU4tdjdqdGZTbFVJU3B6ZUxPX1hkT3hBanZKRklkNHA0RVJQWjlxdGNnazNRdzNQSExQNld4eTAzckNUSWJrOWp1ZExzblFYczZGQldheXBLUzFIc2t4STA4SHhwMmtrTTRhYkUtMUx5MUt2T1h5bUdTb1E2U2RzOFo4MnNnVXB0NDVrcEJPOUxrU3IyNUN6bGxJTmZIenpXSUtGdUJfZWc?oc=5",
-   "src": "pharma.economictimes.indiatimes.com"
   }
  ],
  "india_papers": [
@@ -1104,6 +1083,12 @@
    "u": "https://doi.org/10.4103/ijp.ijp_832_25"
   },
   {
+   "t": "Transitional B cell development and clinical implications: mechanisms and therapeutic perspectives.",
+   "j": "Expert Rev Clin Immunol",
+   "d": "2026 Dec 23",
+   "u": "https://doi.org/10.1080/1744666X.2026.2784206"
+  },
+  {
    "t": "Leaflet-resolved imaging of lipid packing reveals a bifunctional plasma membrane bilayer.",
    "j": "Curr Biol",
    "d": "2026 Dec 23",
@@ -1120,12 +1105,6 @@
    "j": "Metabolism",
    "d": "2026 Dec 22",
    "u": "https://doi.org/10.1016/j.metabol.2026.156897"
-  },
-  {
-   "t": "ADT-030, a novel PDE10 inhibitor, demonstrates potent antitumor activity in pancreatic ductal adenocarcinoma.",
-   "j": "Signal Transduct Target Ther",
-   "d": "2026 Dec 22",
-   "u": "https://doi.org/10.1038/s41392-026-03050-3"
   }
  ],
  "sources": {
@@ -1133,7 +1112,7 @@
   "Fierce Biotech": "failed",
   "GEN": 6,
   "Endpoints": "failed",
-  "STAT": 5,
+  "STAT": 4,
   "BioPharma Dive": 1,
   "Labiotech": 0,
   "Nature Biotechnology": 0,
@@ -1141,8 +1120,8 @@
   "Phys.org": 7,
   "Quanta": 1,
   "TechCrunch": 0,
-  "Google News: comp bio": 15,
-  "Google News: AI bio startups": 42,
-  "Google News: GenomeWeb": 62
+  "Google News: comp bio": 14,
+  "Google News: AI bio startups": 38,
+  "Google News: GenomeWeb": 59
  }
 }
