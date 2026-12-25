@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:42Z",
+ "updated": "2026-12-25T14:58Z",
  "papers": {
   "bioinformatics": [
    [
@@ -730,11 +730,46 @@
  ],
  "news": [
   {
+   "t": "Patna High Court: Higher Degree In Bioinformatics Cannot Replace Botany Or Zoology At Graduation",
+   "s": "",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRFppVm1BUXdzdVZfR1YtS0RucHhBZE0zalMwS001UDlnVmhTaFlvSlpEZDNoSkhHMTBDSTBoX3NudDYwQVR4VDFSZHVVcE9Mc0pueXdwSXAzS2JrVnZoU2VJbjROb08tMUZPUU1Ra19tcWtYZkZFSTdoNnd2dUdKSTVjbUNvOC12UVNtbmJR?oc=5",
+   "src": "Patna Press"
+  },
+  {
+   "t": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
+   "s": "",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5",
+   "src": "36Kr"
+  },
+  {
+   "t": "Zydus Group plans life sciences university in Gujarat focusing on AI drug discovery and biomedical research",
+   "s": "",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOWUxId2NaSDhjQXpIT2c0U2VTZmNTTDBNWFdoU1VWeVdtUUJxT0JJSGR0OVNhOWQ3X3VBb1R6REpQVXJpX0xGWDFkWmJ0bGtkNmJGZTJOZFdpZGV2TmtNak1aUEZmODZnWHdkRHVUTUQ4WjZYWkd3ek9SZ0VCTWI1aEh4QWpMTnFWdV9FeU9iaGw5UkJSS05kbV9adzJMcnBLYm4xa3pWWE9DT3RfUjg1eFZ1M041WTBicU5ONnRPdEoxbk02NXRqaW5uRl94TEx3cGtBVzhOd0tnZUd5bHhqZnhVTGVGaWpoSWxhM9IB8wFBVV95cUxPUWFzT1QyX2c2SG9XVXh5dW0zMEZLM2ZUbDJNWHZRYkF1S2VMTWQ3N3NoMFkyMFJsR3U1VW5fMHpXMmdfLVNITzlXXzlBSGlqbllORkp3MTc2eWViSUhuR2trTnFyZklqS2htLUdrc2VQcG9RMU5ZcThhUUp4WjBKclJjRkpMVXQ2WG9taTliUXBBVHpHVnhPRTVDSDFKN2xEQmlLRHlTckxWcS1tOTFTYkZiZlRXMHEwX2dOX1gxRFRoR09aYzNRcnMyMEtCOWxtaEV6bndweU40TjNVeGI4SmdEeHpyRFNsM0ZPYkFjU1VmOFE?oc=5",
+   "src": "BusinessLine"
+  },
+  {
+   "t": "This Nobel-winning lab used AI to invent new proteins that can regrow your bones and build computer chips",
+   "s": "",
+   "d": "2026-12-25",
+   "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPM1JvRUFKRUJCQml0T0VLNlYtUlI5NWRLYWVsSHlzeWZ3TXRmUDRJZENURHBTbUFEYm8tYkYzLTByNWVjblV4NVUya01lTzI2UVdraVV2MmNOR3gyU0VKaDBOaFdZMWx6S3g4d3JmY0NsdlNCVVFxRGRrWkNXejdhekNtMlFaMWozVm5ZMVByc3ozSjdKYWdQYjZVYS1PZEM0dTNESmUtSVhVWUxoc2hBYUxKdG5MNTVEQlFnLTdQcWJjTS1CM2JVZkdlVkMwUTF1YVlPS0JwT1FuNlAwSjlLQUs5QW1uZTB0UHdVM3ltc2hTM0pHdjBhbnVlcnhMQ1VxLThQMVNVaFZlZE1DcXZFMTlCcVNfWjjSAZwCQVVfeXFMTTBPUHROdENsLXE5MHNiU1FBb0JZTlIzUTJlTnhqWk53ZTRZeDB6TGxVbnNKRDlIX3l6WGI4dEg0dGh4WG9Yel9Tblo2ZHF6bkF0NGtwaFpnLUFpWWF2RE0tYzVyaUVkcG5pRnp4RDRKMTZWMXQwM242dnBYQ29BNm1yXzVIUGFueVhwendmZnBFOWNvMHpxRlB0SjJnSk9kV0UyQVg5NW1ZRFc5YnBfbURBdmlZV0VxdTR4d1JFZEhrS0FTRzBndzRCdndlbURNQmJqQW9hTHMyR3JUWE1CZDFPa1gxXzc3aVBMRkxHelFyeFZweHF1ZXFESXlHdUl5T25mU2F3Y0tqQjdKS1RLZXRDTzVTYkM1YXJvTmo?oc=5",
+   "src": "The Times of India"
+  },
+  {
    "t": "STAT+: AI chatbots can give safe medical advice — until they get pushback",
    "s": "Chatbots abandoned safe medical advice when users pushed back, researchers found, exposing a critical flaw in a technology used by millions.",
    "d": "2026-12-24",
    "u": "https://www.statnews.com/2026/12/24/medical-ai-safety-when-users-argue-with-chatbots/?utm_campaign=rss",
    "src": "STAT"
+  },
+  {
+   "t": "The best biotech conversations of 2026: highlights from a year of Beyond Biotech",
+   "s": "The one-liners that stuck with us, a few origin stories, some bold calls on China, obesity and AI, and plenty of practical advice for anyone building a biotech. The post The best biotech conversations of 2026: highlight…",
+   "d": "2026-12-24",
+   "u": "https://www.labiotech.eu/podcast/the-best-biotech-conversations-of-2026-highlights-from-a-year-of-beyond-biotech/",
+   "src": "Labiotech"
   },
   {
    "t": "Patna High Court Rules Botany or Zoology Honours Degree Mandatory for Assistant Professor Posts, Bioinformatics Degree Alone Not Enough",
@@ -765,6 +800,13 @@
    "src": "더파마뉴스"
   },
   {
+   "t": "AI Drug Discovery in 2027: R&D Budget Flows and Investment Opportunities Across the Industry Chain",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wZXdBeTV6M2YxN3QwMlBfWmlmcEJZVG96UkZUS0hFa3VfZTRUSngzUnpVNU9HR3FYcG5IbGlnLVVJdVF0MG9wWHNhNl9IU25FSUEw?oc=5",
+   "src": "Longbridge"
+  },
+  {
    "t": "Nobel-winning UW lab designs proteins that could help repair bones and make computer chips",
    "s": "",
    "d": "2026-12-24",
@@ -772,18 +814,18 @@
    "src": "GeekWire"
   },
   {
-   "t": "Dong-A ST Joins Eli Lilly's AI Drug Discovery Platform TuneLab",
-   "s": "",
-   "d": "2026-12-24",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTJDV2V6bnUzNDVMSWN1bTVUTXlaRXc0RkVueXJLYXdqazdtS3RJYzNucHZBdXBid3VBRFpTbTRYeDdFRzg2c3M2cjFhZ01WckJvenU4YUlPZkxyZ2hQRkJhYnotdW1DRHhtUXlkRDdVSEpGV2dCTURxdC1uOXhqSWNPd285UjJuX2t4d040UWxVb25UczhMVWdn?oc=5",
-   "src": "Seoul Economic Daily"
-  },
-  {
    "t": "AI can discover miracle drugs, but it needs monkeys: Why prices have hit $27,000",
    "s": "",
    "d": "2026-12-24",
    "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQN2lsV1VMcHdFa1pwcS03OHVNbnNBQzBMN2RHZUpILVhtd1hTRWhGZ0FHVHYyNkVpWmxvanhfcTRtMlJXNWp5eUJZcW5meEdibkhzNXV2aTNjSGRHUEs0Y3hpeEo1V0lMbWs0TWItVEhSQ0dWWTVFVXh6UkZLYjM5Xy1ldE1FdkZERWNac0szakV2aVo1bXcyZWpranM4M3FjamRSLUIzTDlrZkcxRDgtY3RNTHFqRUgySjVYVnl5RDNUMHIya1J0V1NfNTNWam43cW81Z2NPRWJpZlhQ0gHiAUFVX3lxTE1oazlCSGZPMFZ1N05aMnQxcFlES0pEZ1VVNjB3dm1IZVpCVlNHWVVNQUlTemhOZW5zb3hEcEVDMEh5aFhiS0YtOHZwT21Ub2liNWNQam9NZHd1ZU05UWJKLWpxamg1a1VpanhLcXlWREdpQ3RzcFhxVVZPMjRQemhHYldYRUFwYWY4YTZKWnZFRW50RnY3Tks2SXN0MVVZNHNhYWlwRGVuMG9HN2o2M0lvME5uRWNoWEVjUUlHRjhFdlczeGJfVEpjNUFiYi0tYU42bkhUeWJ2em50NThjZlJzNmc?oc=5",
    "src": "Business Today"
+  },
+  {
+   "t": "Dong-A ST Joins Eli Lilly's AI Drug Discovery Platform TuneLab",
+   "s": "",
+   "d": "2026-12-24",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOTJDV2V6bnUzNDVMSWN1bTVUTXlaRXc0RkVueXJLYXdqazdtS3RJYzNucHZBdXBid3VBRFpTbTRYeDdFRzg2c3M2cjFhZ01WckJvenU4YUlPZkxyZ2hQRkJhYnotdW1DRHhtUXlkRDdVSEpGV2dCTURxdC1uOXhqSWNPd285UjJuX2t4d040UWxVb25UczhMVWdn?oc=5",
+   "src": "Seoul Economic Daily"
   },
   {
    "t": "AI Drug Discovery Era Sparks Race for Lab Infrastructure",
@@ -842,13 +884,6 @@
    "src": "LiveChennai"
   },
   {
-   "t": "Pakistan, China Explore Research Cooperation in Genomics and Artificial Intelligence",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTU0tQmFHaV9BODJqaHZMdFllWTE0TUwyV2ZkVk1jRXZQVU51SE1Fb3pQeGRZVHBHZGtVTndUaXg5aW9GcEJoWGlwdjBKT0FNbXBNcEo0dGZ2bnNyZDNCUk5iQ2U1OE5RTDM2Tl9MNEYyNGotVWxxWXRSa0p3VjRWc050ZlliVlRtbFRGU3hBa3FiaUhKMVhROGx3ZEkwLXRmb1h6VEpCTmx2SVY1OEVPY2FnNzJzU20ydWJkbW9td3FWVnR0ZV9UYnBlbw?oc=5",
-   "src": "Daily Independent"
-  },
-  {
    "t": "Lab equipment stocks soar on AI drug discovery bet",
    "s": "",
    "d": "2026-12-23",
@@ -903,41 +938,6 @@
    "d": "2026-12-23",
    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQUNZSzFMOThMZDZQaFBJSl9nbUJtdkZIOXpMcWhnMF9BYnZfSWhEeWdWWTNxRk1YalZMVWpPeEdxZWd2elJTSFN6ZmluSHNfRm9LNjdUTnU3ejIxNTE5NFVBYm1kbDh4NXd0ZHRHZWF1ekxZWnhIcHdudTBpOEwxaHUyMmY4STUzMFpDbmVYeU50UQ?oc=5",
    "src": "GenomeWeb"
-  },
-  {
-   "t": "Regeneron to File for Approval of Cemdisiran-Pozelimab in PNH",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc2hMNGNzTmU4RXdsMEY2TzlSeWRISW1rUjRkSTRwQkFSdWVMYzFlVTV5amhVZUdtYldPRjBqNXpBX3JhaE04SmpmZl9sTDJVYUdpNWxVN3dWdWFldzZ3dUN5dWozZG1wbTJPMWJ5X1pjUjJYR2tUUTd5MXRmdFota1dlelc5Z1Z3Z2dYWEdIR3FXcEV2ZlFqbDZTYU80aTV4ZWRr?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "CDC Plans to Bolster Dx, Genomic Surveillance to Help Re-eliminate Measles in the US",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb1o4MFB1czM3ckFXNmdkUGJtZHBhZ2llaDg1aEJ6dmRVUXNMT2xuMnZIdTlhVGtuUDlEbGhuRnhsd1BjeFZRdlluWmJyWXJRMnhRWVBXVktKNFBKYW84dnB0Qm50WjE5elVBSDNabkdZZ2FWUDM4Sy1hVkhKXzlMTloyblhvME93Q3lkTnRjODFST3lEbE1fZnNEcGJtOURHRzlJ?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "CelLBxHealth: Allison Rossiter",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3cjYtRTZoS0QwdGhWRGRHdDRZeDhpTFhvMzVQVlFKWTN1SGxNRlB1alNRYnFNYlJHYzhhLVg3YzhvczhYSm9KTXlrTk1uNHo2aW5WTjJ2Z2xvXzZLOGswZEpuSkRYNHZSNnpVcHhpbzA?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "Grail Closes $402.6M Public Offering of Common Stock",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGFGRXZwLURWeHNzRnlua3pjNTdxbm8tOXdJTm1yV09abHFsb1VXOXpWVjAxY2FnZVNnWmw0Z052LXRid0ZmUEtKWVEyTUJaUzk5VlJ2TE15MjE5NHdUOEJxUW4yVU9EVnBrZF9qUHI5ZDB1aV84S0F6VDJhaWtvbmlHSHR3VGNIY2FyUVdWNGZlakdsZTE0M0hRNA?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "The Environmental Case for Single-Use Systems, Free Pharmaceutical Online Live Webinar",
-   "s": "",
-   "d": "2026-12-23",
-   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QWUtHelg2Q1N3MXpZVGw2MlBsa1NhdDFncGNZOS1HZHAxeEdJVVNESkt2ckZjZ1ZIcjFEMm5LRm5CdjdGZmFZT2tZTlV1YjV1bDZ4TGNIdXZPdmtmZUE?oc=5",
-   "src": "GenomeWeb"
   }
  ],
  "jobs": [
@@ -984,13 +984,6 @@
    "d": "2026-12-24",
    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RQ3VCLWROZGZPTEQ5VC13dFVTRndTZTFtU19Yc0tYNVpWSGdvcGpUb2t3VGdMUHdrVU5jczN0ZnpYWTlNSHpULTY4VUl0MVNJdVR3bHlRZVJndnlCNFpvTFRKOS00Wm90ZThKQ2o2X0tPUmlhQVZfZk80Z1J0Zw?oc=5",
    "src": "Medical Buyer"
-  },
-  {
-   "t": "AI, biotech research could pose new disease risks; WHO maps four possible futures",
-   "s": "",
-   "d": "2026-12-24",
-   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOLW1RVS1sRUdIVXhhLWtVV0hqNExpWVVqdEltV2lXWGd2Uk9LVzBmdk5aNVUwblFFclZmYnJYMmtia3M1QXVMem5qbG1kMXN1Q1VGdFhyVmVNTTBkV1NhcjBCVmdZbTJxaXVUeFlkMG9LcU5LWHFvVzBxdUNDeWJjd0d3ek9vbGsweWkzdXE5UWs5NE1sc1Q3MVJBdWxaS01iMDhIT3NGLWxldGk5ZVJJd3ZqRkF0OW9IV3hIU2hjLXZhTU4zTmFzYXpNT0FlSzBOYUdINkVZUGdQMkNSSXVIVNIB5gFBVV95cUxOWWljZVpCbDdvcUVwdEFjWFJIWFlhbjlWMU1iYzZ6TlpNSmpZaFdzNWlDRFNINlFLajdnYU51MDdfTTJrcDYza1o1aVlaVW9DSDMwXzQzZlBUSlphQ25QMmpnbGZ0aXdwX1dRbE5HYnFLNEFWYzMzUl9SWkk2OUxSUFRPZjY0R3k1MjJEWEVfUDNHMC1rNEhQTE1TTzR3VW5USWdZS2RvQVNEcVlNTVlxOHdzajJSZ3RjeVgzc1lBV2VzNXBadkxhVkVoUXpkaUxnWDFsQXVRSXlzcDJ4MFdpcnh0WkU0Zw?oc=5",
-   "src": "The Times of India"
   },
   {
    "t": "Japan wants 21,000 Indian students: Could its worker shortage open new study routes?",
@@ -1040,6 +1033,13 @@
    "d": "2026-12-24",
    "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQakxqU0kzSC00cGdDejhJMThsY243ck5halg0MnlFa1lMNDhPTGNwMmxoOXJvS29CU2lfRjZUbklTdXVfY1FjUWR1UjJwVEsxdUlKMi1uTlBaMlVSN1RabGkwRWlaVjRON2FFRkVEVE8xdnkzWFVQSnBKMHkxV25TMnlWYndkRnlYMFRwdlg1OWtCVWdoZWxhbC1TUHExNUZ3T3pVY1drckRHdFA1d1B1elp4UDFQZGQ4UFp0Sk5feGZfTENIS2ppajhmT29JTUM0V3hHTnhuRVN2Wm8?oc=5",
    "src": "BioSpectrum India"
+  },
+  {
+   "t": "India entering era of personalised and precision medicine driven by genomics and AI: Jitendra Singh",
+   "s": "",
+   "d": "2026-12-23",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPa3FYWUVhM0ZuRlRrZFhlTlBWZEdrNnYtV3dSQ3VrRWZGMWlldHoxTjhyRWF0VVFCbjIyUVkxQ1V0djlZUmpGRC0xOGlpenpfMkZNLXNKUHJPZHdtSmVld29kWjFxaFJ5WmtsS085MlRRemNrNS1JMnA0YkNHVXFWRENDSUpJQk1PZFZpeXlMNU5fN1hyaERaUlgxeTNtYXp4MnBGYk53VmRwT2JOYmdmWFN5dWlNM0RhM3Z6cHp3NllHQQ?oc=5",
+   "src": "DD News"
   }
  ],
  "india_papers": [
@@ -1099,14 +1099,14 @@
   "Endpoints": "failed",
   "STAT": 5,
   "BioPharma Dive": 1,
-  "Labiotech": 0,
+  "Labiotech": 1,
   "Nature Biotechnology": "failed",
   "ScienceDaily": 1,
   "Phys.org": 7,
   "Quanta": 0,
   "TechCrunch": 0,
-  "Google News: comp bio": 13,
-  "Google News: AI bio startups": 37,
+  "Google News: comp bio": 12,
+  "Google News: AI bio startups": 38,
   "Google News: GenomeWeb": 46
  }
 }
