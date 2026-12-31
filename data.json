@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:24Z",
+ "updated": "2026-12-31T07:00Z",
  "papers": {
   "bioinformatics": [
    [
@@ -185,6 +185,36 @@
     ]
    ],
    [
+    "10.64898/2026.12.28.777135",
+    "Lipid Membrane Disruption by Amyloid-β (1-42) and Antimicrobial Peptide LL-37 Revealed by High-Speed AFM and BLM Electrophysiology",
+    "Filice, C. T. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.28.777135",
+    [
+     {
+      "name": "Zoya Leonenko",
+      "role": "Corresponding author",
+      "aff": "University of Waterloo",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.24.776697",
+    "Learning conformation-sensitive MSA representations for protein ensemble prediction",
+    "Zhang, J. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.24.776697",
+    [
+     {
+      "name": "Xiaolin Cheng",
+      "role": "Corresponding author",
+      "aff": "The Ohio State University College of Pharmacy",
+      "email": ""
+     }
+    ]
+   ],
+   [
     "10.64898/2026.12.23.772711",
     "Integrated CryoEM and Solid-State NMR Structure of a Disease-Relevant Alpha-Synuclein Fibril",
     "Warmuth, O. A. et al.",
@@ -273,36 +303,6 @@
       "email": ""
      }
     ]
-   ],
-   [
-    "10.64898/2026.12.23.776579",
-    "Excited-State Quenching and Aggregation Contribute to Cu2+-Induced Fluorescence Inhibition in the Fluorescent Protein Venus",
-    "Wu, T. et al.",
-    "2026-12-29",
-    "https://doi.org/10.64898/2026.12.23.776579",
-    [
-     {
-      "name": "Takeharu Nagai",
-      "role": "Corresponding author",
-      "aff": "SANKEN, The University of Osaka",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.23.776266",
-    "De Novo Ice-Binding Protein Design with Generative Deep Learning",
-    "Calia, C. N. et al.",
-    "2026-12-29",
-    "https://doi.org/10.64898/2026.12.23.776266",
-    [
-     {
-      "name": "Paesani Lab",
-      "role": "Corresponding author",
-      "aff": "University of California San Diego",
-      "email": ""
-     }
-    ]
    ]
   ],
   "systems biology": [
@@ -332,6 +332,51 @@
       "name": "Xiufen Zou",
       "role": "Corresponding author",
       "aff": "School of Mathematics and Statistics, Wuhan University",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.19.775453",
+    "Paradoxical differences between kinase inhibition and1protein degradation in signaling networks2",
+    "Prabakaran, S.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.19.775453",
+    [
+     {
+      "name": "Sudhakaran Prabakaran",
+      "role": "Corresponding author",
+      "aff": "Northeastern University",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.28.777120",
+    "An in vitro and in vivo N-glycoproteome Turnover Atlas Decodes Functional Glycan States",
+    "Di, Y. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.28.777120",
+    [
+     {
+      "name": "Yansheng Liu",
+      "role": "Corresponding author",
+      "aff": "Yale Cancer Biology Institute, Yale University School of Medicine",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.28.777185",
+    "Quantitative systems pharmacology modeling of stromal--immune interactions and immunotherapy response in pancreatic cancer",
+    "Eliason, J. N. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.28.777185",
+    [
+     {
+      "name": "Joel N Eliason",
+      "role": "Corresponding author",
+      "aff": "Johns Hopkins University",
       "email": ""
      }
     ]
@@ -410,51 +455,6 @@
       "email": ""
      }
     ]
-   ],
-   [
-    "10.64898/2026.12.18.775216",
-    "Conflict amplifies cholera transmission and induces backward bifurcation: A spatially structured model with identifiability and security-constrained optimal control",
-    "Asgedom, A. A. et al.",
-    "2026-12-29",
-    "https://doi.org/10.64898/2026.12.18.775216",
-    [
-     {
-      "name": "Abadi Abraha Asgedom",
-      "role": "Corresponding author",
-      "aff": "Mekelle University College of Natural and Computational Sciences",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.18.775213",
-    "Forecast stacking of a behavioural model ensemble selects transmission-reducing mechanisms across time and space during the COVID-19 pandemic",
-    "Van Wesemael, T. et al.",
-    "2026-12-29",
-    "https://doi.org/10.64898/2026.12.18.775213",
-    [
-     {
-      "name": "Tim Van Wesemael",
-      "role": "Corresponding author",
-      "aff": "Ghent University",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.18.775192",
-    "The burden paradox of adaptive epidemic control",
-    "Kim, W., Ghim, C.-M.",
-    "2026-12-29",
-    "https://doi.org/10.64898/2026.12.18.775192",
-    [
-     {
-      "name": "Cheol-Min Ghim",
-      "role": "Corresponding author",
-      "aff": "Ulsan National Institute of Science and Technology",
-      "email": ""
-     }
-    ]
    ]
   ],
   "synthetic biology": [
@@ -484,6 +484,51 @@
       "name": "Nam Woo Cho",
       "role": "Corresponding author",
       "aff": "University of California, San Francisco",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.26.776871",
+    "A Comprehensive Biophysical-Machine Learning Framework for Understanding Antisense Oligonucleotide Activity for its Efficient Rational Design",
+    "Kovaliov, M. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.26.776871",
+    [
+     {
+      "name": "Tamir Tuller",
+      "role": "Corresponding author",
+      "aff": "Tel Aviv University",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.28.775916",
+    "Gene-overlap with RelE toxin limits horizontal gene transfer in microbial soil derived communities",
+    "Chlebek, J. L. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.28.775916",
+    [
+     {
+      "name": "Dan M Park",
+      "role": "Corresponding author",
+      "aff": "Lawrence Livermore National Laboratory",
+      "email": ""
+     }
+    ]
+   ],
+   [
+    "10.64898/2026.12.27.776894",
+    "Solvophilicity of polymerases and Cas nucleases enables ultrarapid synthetic evolution of nucleic acid diagnostic and gene editing systems",
+    "Lee, R. et al.",
+    "2026-12-30",
+    "https://doi.org/10.64898/2026.12.27.776894",
+    [
+     {
+      "name": "Raj Chakrabarti",
+      "role": "Corresponding author",
+      "aff": "PMC Advanced Technology",
       "email": ""
      }
     ]
@@ -562,137 +607,114 @@
       "email": ""
      }
     ]
-   ],
-   [
-    "10.64898/2026.12.28.777056",
-    "Cell-free production and purification of eukaryotic proteins using Xenopus egg extracts",
-    "Pei, X. et al.",
-    "2026-12-28",
-    "https://doi.org/10.64898/2026.12.28.777056",
-    [
-     {
-      "name": "Xianrui Cheng",
-      "role": "Corresponding author",
-      "aff": "University of Southern California",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.23.776446",
-    "A Split GFP Rheostat reveals the effect of codon order on protein yield and expression burden",
-    "Hofmann, M. et al.",
-    "2026-12-28",
-    "https://doi.org/10.64898/2026.12.23.776446",
-    [
-     {
-      "name": "Manish Kushwaha",
-      "role": "Corresponding author",
-      "aff": "Universite Paris-Saclay, INRAE, AgroParisTech, Micalis Institute, 78352 Jouy-en-Josas, France.",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.28.777084",
-    "Folding Pathway Engineering of the Curvature of Genetically Encoded RNA Filaments",
-    "Yang, Y. et al.",
-    "2026-12-28",
-    "https://doi.org/10.64898/2026.12.28.777084",
-    [
-     {
-      "name": "Cees Dekker",
-      "role": "Corresponding author",
-      "aff": "Kavli Institute of Nanoscience Delft",
-      "email": ""
-     }
-    ]
    ]
   ],
   "arxiv": [
    [
     "",
-    "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
-    "Wenbo Zhang, Qingxu Xian",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.45780",
+    "Recovering variant-effect signals beyond protein language model likelihood",
+    "Hongyi Gao et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47314",
     []
    ],
    [
     "",
-    "TalkFold: Steering Pretrained Co-folding Models with Frontier Language Models",
-    "Taewon Kim et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.45825",
+    "Bridging scales to learn cell-cell adhesion from partial trajectory data",
+    "Jose A. Carrillo et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47321",
     []
    ],
    [
     "",
-    "EpiFlow: Preference-Aligned Discrete Flow Matching for Target-Conditioned Epitope Design",
-    "Gufeng Yu et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.46350",
+    "COHERE: Coherent Response Transfer for Cross-Context Perturbation Prediction",
+    "Zhiwen Xu et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47327",
     []
    ],
    [
     "",
-    "Classification of minimal zero-one reaction networks admitting nondegenerate Hopf bifurcations",
-    "Kaizhang Wang, Bican Xia",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.45461",
+    "Which sewer samples can locate a neighbourhood outbreak? Identifiability and design of wastewater sampling plans on a city network",
+    "Christopher T. DeGroot et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47330",
     []
    ],
    [
     "",
-    "Fast Algebraic Uniform Design and Data-Driven Inverse-Response Double Sampling for Tetrapeptide and Pentapeptide Property Prediction",
-    "Haojin Zhou, Jiaqi Wang",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.45901",
+    "An AI framework for virtual spatial multi-omics and population-scale cancer discovery",
+    "Wenhui Lei et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47331",
     []
    ],
    [
     "",
-    "How the storage format of methylation knowledge affects the accuracy and efficiency of AI agents",
-    "Daanish Aleem Qureshi et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.46034",
+    "OFold: Scaling and Balancing Biomolecular Structure Prediction with Geometric MoE",
+    "Valhalla Technology",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47335",
     []
    ],
    [
     "",
-    "Stronger Baselines for Text-Guided Protein Design",
-    "Yifan Deng et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.46659",
+    "SHIFT: Variance-aware Flow Transport in Gene Space for Single-Cell Perturbation Response Prediction",
+    "Yucheng Guo et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47357",
     []
    ],
    [
     "",
-    "GHOST: Gene-regulation and Homeostasis in Optimal Single-cell Transport",
-    "Heather A. Harrington et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2612.46729",
+    "Commutative Algebra Uncovers Pathogens across Viruses and Bacteria",
+    "Alice Wachira et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.47424",
     []
    ],
    [
     "",
-    "Resolving superposition uncovers biological relationships encoded by deep learning models",
-    "Jisung Park et al.",
-    "2026-12-30",
-    "https://arxiv.org/abs/2606.31394",
+    "CellCodex: An LLM-Based Virtual Cell for Genetic and Pharmacological Perturbations",
+    "Mutian Hong",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.48313",
     []
    ],
    [
     "",
-    "Structure-Preserving Universal Differential Equations for Epidemic Dynamics",
-    "ABdallah Alsammani, Maia Martcheva",
-    "2026-12-30",
-    "https://arxiv.org/abs/2611.23291",
+    "Toward Default Mode Network Connectivity-Guided Frequency Selection for taVNS in Major Depressive Disorder",
+    "Sarah Alizadeh et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.48706",
+    []
+   ],
+   [
+    "",
+    "Beyond AI structure prediction: Resolving ambiguity with an adaptive Bayesian loop of NMR experiments",
+    "Florin Teleanu et al.",
+    "2026-12-31",
+    "https://arxiv.org/abs/2612.48764",
+    []
+   ],
+   [
+    "",
+    "Refined HLA Linkage Disequilibrium Architectures of World Populations by a Novel Allelic Correlation Measure",
+    "Fei Zhang, Weixiong Zhang",
+    "2026-12-31",
+    "https://arxiv.org/abs/2512.05573",
     []
    ]
   ]
  },
  "pubmed": [
+  {
+   "t": "Global genomic and phenotypic characterization of the emerging O10:K4 Vibrio parahaemolyticus serotype with increased virulence potential.",
+   "j": "Emerg Microbes Infect",
+   "d": "2027 Dec",
+   "u": "https://doi.org/10.1080/22221751.2026.2783515"
+  },
   {
    "t": "Prophage Tail Fiber C-Terminus Receptor-Binding Protein of Shiga Toxin-Producing Escherichia coli (STEC) Identified by MALDI-TOF-TOF and Targeted Top-Down Analysis.",
    "j": "Rapid Commun Mass Spectrom",
@@ -734,15 +756,16 @@
    "j": "Int J Ophthalmol",
    "d": "2027",
    "u": "https://doi.org/10.18240/ijo.2027.01.05"
-  },
-  {
-   "t": "Bioinformatic Characterization of Regulated IRE1α-Dependent Decay (RIDD) in Heart Failure.",
-   "j": "FASEB J",
-   "d": "2027 Jan 15",
-   "u": "https://doi.org/10.1096/fsb2.72613"
   }
  ],
  "news": [
+  {
+   "t": "AI healthcare stocks showed strong performance; XtalPi Holdings (02228) rose 8.52%. Institutional investors are optimistic about incremental growth in the AI drug discovery value chain.",
+   "s": "",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR0VRVTZUcW1BVkFDY2tlTmRVeXJ1RlUtTlN1TzJ6XzdlUnQ4bXFuYkEwTEloenhZSnE3UC1IcG5Vc2w4NzhlOHM5cEFVc0NtblJtV1p2ZVZQZlB0bXZLbkkzajNVSC05Z2k0U0xfWVF5cUdMdmNBVXlrZ0tTNFd1eEN2a0pqelRDc2d2WFl0MTF4dkMxc2lXdXJwNTVBMHMyUzM0MnJYVXhmdVlmTmxvVEtlRXQyTkNR?oc=5",
+   "src": "Moomoo"
+  },
   {
    "t": "STAT+: 3 key issues to watch at the FDA in 2027",
    "s": "Bernie Sanders is in charge of a crucial funding bill. And the rise of AI presents major challenges.",
@@ -765,11 +788,25 @@
    "src": "STAT"
   },
   {
+   "t": "New free tool opens the ‘black box’ of AI protein modelling",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDdyaUtpSHBKMEtfWnFzY2I1N1NFY2hGSTBPOWdxUWVnR2laMHprQWd0aTduMm1UYVEtZlRualM3ZThfQW9WVTNWaGhFNkZ6dEpqeWFpRzh1cnl6NFpGX2d0TlVUckxyaElXWEo3NE9GYVdwQ3RINGNMZGdiNEl3QTVXMks?oc=5",
+   "src": "Technology Org"
+  },
+  {
    "t": "Yuhan Targets First Half of 2027 for AI Drug Discovery Platform",
    "s": "",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSmR5RWc2N01XOG1DdFR4c1lLQWgzejJfdnpRVVgzUEJXS3F5TmVXQ2ZfbHh3NGhYMEpubUJ3WVc1VE04bUtuWEVXcTZCdGQtc1VJdlpWYlIxTGN3UWtYU1lwdklKSzFRanpRRXZRT3BaTXNYTThEWHpEX3Vrc0ZxRHNfT0JraUVHNndNd3JLZ25ZU3BYMndobEJHblVCUQ?oc=5",
    "src": "Seoul Economic Daily"
+  },
+  {
+   "t": "Yuhan's AI platform to evaluate thousands of drug candidates at once",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB6WkxtQUs1TmpDX0lMel9tcDl1aGJaUmVKTi10OTU4V1E4NmluYXB5ZDFBd2lXX2N4Ym93UHpjVjcwR0RmaWZUSlV5ak9YR3UtMnhyaEVkWDlTMlQwendGeXhDdXJ3S1RyckNnRGFn0gFyQVVfeXFMTzRvNkZqWlVJRzMtZVVaWGVRMWZPRkJ3OFMwUE5kRUo2TmwwNG85UEx1RUhfbUxpT3ZTNmtEdmc4djNaZ1k1dXdyMTZqbnFoSmtQMHN3bE4tcDBUMXU1R2hWdnFVT1FJVXZwaDZJLUhuXzZR?oc=5",
+   "src": "Korea Biomedical Review"
   },
   {
    "t": "Korean drugmaker Yuhan aims to complete AI drug platform in first half of 2027",
@@ -793,6 +830,20 @@
    "src": "BigGo Finance"
   },
   {
+   "t": "ABL Texcell Diagnostics Raises €2M in Private Placement",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnprY1ZCb2Z1dWxxcWFpZjRSYXBrbm5WS3l6UnNXR3hNQVBCcEFQS0tpQk1Bai1aSzNSR0VKSHM1cURsUTBqSzU0NUM3UjZqNE5wY0Nfck5OU2FoMUNFZkttVk5NVlkxTVp5WVl2NU5oa1dwS2pWbkJGRHVvZ3RFWjlqQ3VHLVJRZi1VZWZFN1JJUFJ4MExHUFR5UzB6ZlVLM21FU1lnN2xkeC1tMG9jZmNRU1I0UQ?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
+   "t": "Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
    "t": "Moderna, Recordati Taking mRNA Therapy for Rare Metabolic Disorder to Regulators",
    "s": "",
    "d": "2026-12-30",
@@ -804,6 +855,13 @@
    "s": "",
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQU0VHZEU2eDkzSUxuYVBqd0ZzdEQ3Y2JZMnEzTkxRN1JPN2hpRFhhMnVJNklLLUxtVkhFVE5ZTTBlRHpEMEs1dms4a1kxZjFfdjQ4aERmUjRMVkhlRWo5aFhJZEtnY2oxZnZYUmtuNzhhal9FZ3d1eEFLajlQZnAxdG03UWVzSEZxdkczc3JuWXFCUm1o?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
+   "t": "GenomeWeb’s Top 10 Stories in Diagnostics for 2026",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA3UXE3UmdDLWoySEswX09zRS1Qa0JoZGp6bzZKQWlOSUdQMEJHVHJMb0NrRjhZdU9zcG1ZaFdpQjRVV1dVWkU5TkZ4TVVWSHdZOFNueWZGb0FJZXk4eHJWSm5TM1hmMm41c19QeGRfRXNpYWlwMU43MGRB?oc=5",
    "src": "GenomeWeb"
   },
   {
@@ -856,24 +914,17 @@
    "src": "The Malaysian Reserve"
   },
   {
+   "t": "SparX Biopharmaceutical - Multi-target cancer antibody development",
+   "s": "",
+   "d": "2026-12-29",
+   "u": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5XdldrX1VzYzFVSG5vUlMxVVpiSVdheUpsTk1vQVB1c3pHbnVuNzl5dm04SzVHSWUwYVZ1Sm1acjRGVUM0aWhjTDRvQUN6V1BfWFZJYkxR?oc=5",
+   "src": "yespress.io"
+  },
+  {
    "t": "Verastem Starts Recruitment for Phase III Trial of VS-7375 in KRAS G12D-Mutant Pancreatic Cancer",
    "s": "",
    "d": "2026-12-29",
    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZkVfdWdhS0ZFeXU2T3ZtNkJxb0FmZFBTSUptbFlBQVFtbS01azlvTlZfNzgtVmtPd19XOVFRU014b0ZaOWZhbC1zcFVIQUJOcVNvZ0d5VWFzMWpoMTFBN0dOYkNuZUQwNDNWWTg4eGxnR2YwWXlKN2tqY0xGY0djenVETUVGYU9HMDYtN09xVWNEem5XdWN4c0V2QUJPcm1jVUpQN1NDLWxEazhDdlZ6RzBscFk?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "Chinese Sequencing Firm Salus Biomed Raises RMB 300M in Series B Financing",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOElYeWlla3Q3cmt5czI4NDVPa1dGRzFmMy16N1IyNGRuX3lnaDBfVG4yU2VxMGF1bURmckZlb1BROXQwMGFDVWhCZ3pUR3pDekNKTm5kX3Bxa3FVY0ZyeHRwNERpcUMwRnVEdG51Q1Y3d3BNU2VJVDFhNTNsVW1oaUVVOWMxOUNGcTVXSmpsVWNyNzNhSW8wRHY4Q1NfY0pnb084?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "Top Research & Tech 2026 Stories: Layoffs, Launches, Lawsuits",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUHItM09LZmYyMEQ2dGdSZ0syNGhMRDFCZ3FaZkVuZ0s4ZkhSdHZ5RkhvcFlpcnJMVERLYjd4VmI0RlRaUzNDSDZ1LXhNV2NhSmRxUUxXbzNULUVZZzk2SC1BVlFESXdtNXZBaVdrVnAtM1VWYUJGenotSE5iQzNYX2RMc3huR0pndjJRaXNncmFDMTk3T0lZRg?oc=5",
    "src": "GenomeWeb"
   },
   {
@@ -891,20 +942,6 @@
    "src": "Phys.org"
   },
   {
-   "t": "Seoul National University biologist says he'll stop using Anthropic's AI",
-   "s": "",
-   "d": "2026-12-28",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX29XMEJuXzlCWFhIYTQtY2lNMGhNQkZYR0hGcnZMSVFGUUlhdk1vTVJjVFhKN0NDeTh3VjBLSWN3dE9zU1prWVh5NWdDOWxJWmJfNG5idVIwMUlDWlRObS12MURSdzlELXpRWTlTZ25mOXBJZ2RCVmRJcVVJb2ZycWRNR01iMU5ZTGRfLWZacGtCN25oUXJ1cTJvRQ?oc=5",
-   "src": "MLQ.ai"
-  },
-  {
-   "t": "ESHG Clinical Genomics and NGS Course 2027: Fellowship Opportunities for Young Genetics Professionals in Italy",
-   "s": "",
-   "d": "2026-12-28",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0wbS0wUmxYMm5oVzRCSXk4WTdmakVDTkR4Mi1kZDNZUUlYdnpjZlgwZUNpblNFakF1a3ZReXRoMGcwd24zWWNGRXpWY2VyeG9sNFpIVHVXWTRmSV9mQUR1b0Q1QlVXNWNvMzF3dlBkeFZwaktWUkE?oc=5",
-   "src": "Global South Opportunities"
-  },
-  {
    "t": "AI drug discovery opens new market as biotech stocks rally ahead of JPM Healthcare Conference",
    "s": "",
    "d": "2026-12-28",
@@ -912,18 +949,11 @@
    "src": "머니투데이"
   },
   {
-   "t": "Genetic Tools Europe QLT OncoTrack",
+   "t": "ACROBiosystems and bioSeedin Jointly Launch the \"Design to Deal\" Global AI Protein Drug Design Challenge",
    "s": "",
    "d": "2026-12-28",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPOUhtVmtDRnNmSG1JdE9WeVVybktGTC1LeFVERjIxdnRfc010QVJLSnAwYmtudTJHejBNRVlpTS1HRmJ0VXpzUV9NWXZHVHpUSGNBdTJyYjBqeTRUXzdERmlWOXpiTnd3RC0wY3I4OVdMemZqUE1qWm9kOTVRNE9LUlRqdEdndVJCV1JB?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "Designer Proteins Grow Bone Mineral Crystals Inside Their Cavities, With Early Results for Semiconductor Materials",
-   "s": "",
-   "d": "2026-12-27",
-   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ySm1Rd2g5d3dYYlZ2LWJPcVZRMGZtUDljYXhPcHRsMVFiUkRVZVIxT1MtUFBrM1VsS3JaSlFvc0V0V1hmcnYxb3RuUDFCTll1d0l0bVlCWnFUWE12RVRsa1RkZXQ4eXFycEVRQ3lERXdXN3M?oc=5",
-   "src": "XenoSpectrum"
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQXZKZTR2T1c3N2Y3d1JqSWZwZENTZE94a0lJeE5RdlJ1S3JFOGxWSE1wZ3RlTURWZVNOdEotU3JqNEI1QXRrSU5MYms3ejVzc3pqRmk2alpvVWwxaXdVWU5sV1FneG1uSFNHcUp6eVFlbDJBU2dKTV9RN3BKSzlUaldNZmg5MDJNRFlIRWwzazdYYlRzV0hjcldtVGo2QW1rQWxNeW4ySmhWTjA3UTg0VGNvRnhnLUdtaTZKYUpNVXRxR1ZnSHpQY01XNzZWVlhRYjNwU3B6YlJXNXl4dzJF?oc=5",
+   "src": "The Malaysian Reserve"
   },
   {
    "t": "AI drug discovery market seen reaching $6.9 billion by 2029",
@@ -938,20 +968,6 @@
    "d": "2026-12-26",
    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3FQZ2ZzZGdKbDJRZDlvTUZ6Y3dYcmhsQzA2Vng0cWR6bWZEOEUtRUlZYl9pbXg4RHJYeVRzal9lTjJ2SjNoaXMxVFdZNlVWaVVxYW5oeEwyOUlkNlhlbzdWRXZVcmIxam1SY2ZuYmtYcUZodlpFcFF1ZS1OM1czbEI1WnE2LV9SdVlZUDVQYXJmcTdtdmZtQi1pSVlZcVI0bHFUSkNNdw?oc=5",
    "src": "Department of Health Abu Dhabi"
-  },
-  {
-   "t": "Behind the Claude Shutdown: Insilico Medicine Hits Record Low, AI Drug Discovery Valuation Logic Shifts",
-   "s": "",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlaHdRZVFoUnAwUWtjX1VsNThSRl9odkQwMC1sbmhWZVhvRGcwWEZRZ1hhbkdjSkYzWkxjSmpDNXNjQTdMcG5BclhQWXpXY2t2Zkl6TUE5eWk2YW5UNDFsSTZEck9ET0FlMlhGTzVhWFluVmZTZlE?oc=5",
-   "src": "BigGo Finance"
-  },
-  {
-   "t": "Nearly 20 A-Share Companies Invest in AI Drug Discovery: Who Will Earn the First Bucket of Gold?",
-   "s": "",
-   "d": "2026-12-25",
-   "u": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE81NEk4cHRuMllMdUZfTC1rUG1FMXJILUtLQV9oLXlscEJ1N2pRbkRzTTZ2eVZ2T05meGwyWWdya0pOV2lNa25CZ1dFX0I0Q2hWdWtr?oc=5",
-   "src": "36Kr"
   }
  ],
  "jobs": [
@@ -979,6 +995,27 @@
  ],
  "india_news": [
   {
+   "t": "Aurobindo+pharma+$115+million+acquisition",
+   "s": "",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONUJ1OU5GNWk4YUt6aGZ6cTdiZk5CNUtDVG1qYWJaUkJCMDJsNGV5R2k5c0Q4RnBGZjM3dmo5QUxIbUtzZXBXd2R2c3R6OC0tTFNrMHhqUzVlZDhzTG80dEswd3hGd3g4X2lKZXVLV29xeEZVMUxXek43aGNsR3g1YjdnN3Z4RDJZeno2Wkp6dVI5OGc?oc=5",
+   "src": "pharma.economictimes.indiatimes.com"
+  },
+  {
+   "t": "Fermenta Biotech Share Price, Stock Price Today - NSE/BSE Live",
+   "s": "",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVpZXzNCdjdybGlfSmowcm84SWphQllQVzJBdWxiZkJiY1NpVnA4bEZ4eDFRNGxkTGg1ajVYYmpiRXZTeXBnc2FJQUE0bjNOZjByRlpqQ0ppSnVQbDVaYzRBZ0QxYXFQVzJsRUdranJFY1FhUTROQXNZR2tIUXhITg?oc=5",
+   "src": "NDTV Profit"
+  },
+  {
+   "t": "Sheel Biotech Yearly results, Financial Summary",
+   "s": "",
+   "d": "2026-12-31",
+   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9CN1hramE3V2N1Mk9GeHliYkZOdkZGeXJGRDJwdnVITDdIM0R6MzZTYTdreWJCWGZlNWliWXZoaFdrVmJLbHFkaDN6elUzZWRmWXJaMkdQVVptVG5NTU5TaFRUOFFFc29FbnIwWDBqRFVudUpGeGl4MGN0N2M?oc=5",
+   "src": "The Economic Times"
+  },
+  {
    "t": "BRIC aims at USD 300 billion Indian bioeconomy by 2030 and USD 1 trillion by 2047: Dr. Jitendra Singh",
    "s": "",
    "d": "2026-12-30",
@@ -993,11 +1030,11 @@
    "src": "ETPharma"
   },
   {
-   "t": "Beyond Promising Science: What early-stage biotech must prove before seeking pharma partnerships",
+   "t": "India moving from ‘Pharmacy of the World’ to ‘Global Pharma Powerhouse’: Jitendra Singh",
    "s": "",
    "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObDNmdndWVWRaNmNtaGJ0WlgzTUw5amhhdnVPU1hjeGQ1TEFFbDU0UHBCYW5mdlRGYmhkd3hJbTBMbFp3SkVYVjZKV1g2RzBsVTRyZG80WjIyQ2d1dDhzd25HYkktN1RZcnFMalVzSEQwZVU5NG4zc1loWHNUeFhvWlNZVk1ZOU1LZ3lEdFRReGZOR0g0OTh3RWJaU2p0VHNxUGtLMWZzWnZiYjQ5b08wT1N2bVJ6dDd6NlJDcy1CRG1yWFJVSGxRVUlpSnlUejVDTjRSRHNDdWZ4dHBqUzFkeFh3?oc=5",
-   "src": "BioSpectrum India"
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOEw2TlFVYTJDUklmMnk1NGZwR3l0Qm9DQUxwVURXbUFZTERuMTE0dEFuclZiMzhrRV9ja0tlOWgxR3QzZ0U3RFgxbGVlb29yN2FRSnEzeDJuZTh6cldIMHZ5WWd5MGN0VHhKN0NzQlNFUnpCN2tNNVl0Wksxc2x5bkJRTnhCZEtSOTBpS1ZaZ1FXUkVjbXVYcm9tOHRuWWs5TGE3R0czX1RReS1Y?oc=5",
+   "src": "DD News"
   },
   {
    "t": "BIRAC expands startup support from ideation to commercialization; seeks global compliance as key benchmark",
@@ -1005,6 +1042,13 @@
    "d": "2026-12-30",
    "u": "https://news.google.com/rss/articles/CBMitAJBVV95cUxOZHB3UWxadlpCTmFBVzUzazNMbWdvSVZaeEpQQzhLdnB5cjh0YzBTMFJFZGVlUDVHUzFqOTNxNUNUOHI5S2M0X1c0QmRNaXNURHI5dmFjR0VvTG5Pa1dNN0tBYkIzTlctME1HV2ZEYXBGa1g2czhMbVpUZmRCMHlvbExILU9lWkI2azUzREJpZnNZd1dJdFZBdy1vME9lT01WQ25hZUg5MjNzS1VIQ0t0Z2t3cGYzZHM0WXJhSUFhbWotdEw5czdRX2F1S2NLeHhfZVJRSjBmX2g2X2ItLWx3ZUpDRFRiUndkX2dmRm1oc2RlRW5zTjRlajZoNi00ajQ3MlNoTWZMQm9NNG1oQU40TGtSYWFHZGtFeFdaNGZZOWF0U0JmRk5aUGRMb3kwMnZOMkZGatIB_wFBVV95cUxORU5ubzhrVENuUDBNdlVQdjhKaDRXSUFULVkwZnl2Y1lZLTBvanZGSUhZMFlEb2F5RU5OVndUQk1ZTlZuWVlPQzZXVTZ2QmU1anF2MVVnR3dZelNCVUluSlhQV0czVWRaTHhxQUlBQ3NDNnBNZlo1dE01RTBjTlJQQk5ySTlQRkhOeDNDdnhQeUZCWnlvc1BVS3llcHV5M01jQ2pzZzJ3NWZIUmdDdGpBQldseG12SEwzWVhYanJLZGNWLUc5eGZ4M1ZDZi1HSnBDN1JrMEdSa292TWQ3cmJYWEg0M1JNX1RkcnZLWGJGc1JHWnJLeGhPVWZjWVNMZzg?oc=5",
    "src": "pharma.economictimes.indiatimes.com"
+  },
+  {
+   "t": "SKIMS Must Strengthen Medical Research, Collaborate With National Institutions : Jitendra Singh",
+   "s": "",
+   "d": "2026-12-30",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNRV9GRm9Rbmg0aDB2aVJaNzZFcGRPV1lnckFvUXB3eU9NeFpfWi15QVNzS253aEJlbGhTSUpkWWtpTHMxMnpjQkc1X1N4Wi1GWFFZX1Vvd3ppeWFHUXdLWDl6XzZITkJzNndpemxlM1lUZkpyeVJRZkVtbXQ3R3d2eE00N1E5Nm91eTFZdVNYeklqN3IyejNjU3JjY2tmSHJRTFhfZTV0WGIyMDhjdmw0TlVHSFRzNWNRN1Jr?oc=5",
+   "src": "KashmirPEN"
   },
   {
    "t": "National Medical Commission proposes raising age limit for medical faculty to 75 years",
@@ -1033,34 +1077,6 @@
    "d": "2026-12-29",
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVVZoaHVJX2M5YVNMWXdlWVh5cHpVa0tqSDlfT0JMZTBYazh2WDVrWEdmbWdIZmxXa2Y0a2lHQmswSXVmWGEyZGczdldvWTBDenFDZ1ZDZWo4TjJ0WUY3NW1uSHpKb2ZFSUdveVBzcHlIR3BWQzlJbko0bW9XQ0lNTlRtU1RORlJMT0hrSHJqWjQ3c1lpNTZTRVhDRmFQRUJQYWlQaU9FZHZ1Mi1jeGIyVWdRTmdyQ3hSc2c?oc=5",
    "src": "MarketsMojo"
-  },
-  {
-   "t": "Fermenta Biotech Share Price, Stock Price Today - NSE/BSE Live",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVpZXzNCdjdybGlfSmowcm84SWphQllQVzJBdWxiZkJiY1NpVnA4bEZ4eDFRNGxkTGg1ajVYYmpiRXZTeXBnc2FJQUE0bjNOZjByRlpqQ0ppSnVQbDVaYzRBZ0QxYXFQVzJsRUdranJFY1FhUTROQXNZR2tIUXhITg?oc=5",
-   "src": "NDTV Profit"
-  },
-  {
-   "t": "Centre considering setting up National Genomic Data Grid for precision oncology",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTXlvemlHRHVPejhTMkM1S29BNnBqc3FKUTVnM3Fqay1OZ3JMN3NqVXJkRnJJOVdGV0VGdXk5dmNrSVVLMFZYcFZVR3pvbkJwVHdaU1c2YlhocEgyRVlLSk13RVBWOVk0TGUtRmtVelVIYzJyRkZuWGlHMTJ0bjJrSE1temlFenRzYldTMEhhTXpsdThTZGgzbXhwUXlHNnlEdW1qd1dlcWR0S3M?oc=5",
-   "src": "Medical Buyer"
-  },
-  {
-   "t": "Bharat Biotech Rebuilds With TB Vaccine, Nipah, Ebola and IPO Plans",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUUk3YXY4QW04UVFvclo0ZWViSG5YUEc3Y1cyVlB3RUFiZVBybTAxaEpDTUVNYWV4Vk5rQTlTWWR2Ry1nVjJaLWY2MmU3WVhKR3Qzem02T1p0dVdjZHExcjdiQVROd2xmZUY1SDg1ZnRRaUNRQ1N4b0laSmFnTEdIQlpMaVZjeXljelhTVF9xX3gxYjEzbGtsMlNUWFpPOXdWNE84dTFB?oc=5",
-   "src": "Industry Odisha"
-  },
-  {
-   "t": "Sheel Biotech Target Share Price, Sheel Biotech Share Price Forecast",
-   "s": "",
-   "d": "2026-12-29",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84a3dMQVNUT3B6a1VtYmQ4enlZZDBwcWhReHc5RVp1RkRnLUVJUVV0VWxGenlxbjdudFB4Y2N3cjFPcEdqMEtSdGtuLWotUFNLSlpMVkpNRjROMldNbENUNWllUGtnUUFyeThVOElGd19DT3J0LU9tbmhJZnQ?oc=5",
-   "src": "The Economic Times"
   }
  ],
  "india_papers": [
@@ -1107,16 +1123,16 @@
    "u": "https://doi.org/10.4103/ijp.ijp_832_25"
   },
   {
-   "t": "Assessing the replicability of scientific claims in Drosophila immunity through an analysis of 400 publications.",
-   "j": "Elife",
-   "d": "2026 Dec 29",
-   "u": "https://doi.org/10.7554/eLife.108404"
+   "t": "Systems toxicology and pharmacogenomics in osteoporosis: mechanisms, biomarkers, and personalized treatment.",
+   "j": "Pharmacogenomics",
+   "d": "2026 Dec 30",
+   "u": "https://doi.org/10.1080/14622416.2026.2774890"
   }
  ],
  "sources": {
-  "arXiv q-bio": 10,
+  "arXiv q-bio": 12,
   "Fierce Biotech": "failed",
-  "GEN": 2,
+  "GEN": 1,
   "Endpoints": "failed",
   "STAT": 6,
   "BioPharma Dive": 1,
@@ -1126,8 +1142,8 @@
   "Phys.org": 6,
   "Quanta": 0,
   "TechCrunch": 0,
-  "Google News: comp bio": 4,
-  "Google News: AI bio startups": 22,
+  "Google News: comp bio": 5,
+  "Google News: AI bio startups": 21,
   "Google News: GenomeWeb": 14
  }
 }
