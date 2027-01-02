@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:54Z",
+ "updated": "2027-01-02T14:43Z",
  "papers": {
   "bioinformatics": [
    [
@@ -307,6 +307,21 @@
   ],
   "systems biology": [
    [
+    "10.64898/2026.08.27.747529",
+    "Defining glycoproteoform landscapes through an integrated glycoproteomics approach enabled by high-resolving power proton transfer charge reduction tandem mass spectrometry",
+    "Veth, T. S. et al.",
+    "2027-01-02",
+    "https://doi.org/10.64898/2026.08.27.747529",
+    [
+     {
+      "name": "Nicholas McIlvain Riley",
+      "role": "Corresponding author",
+      "aff": "University of Washington",
+      "email": ""
+     }
+    ]
+   ],
+   [
     "10.64898/2026.12.21.775707",
     "Quality-controlled clinical and molecular profiles from over 450,000 GEO samples for supervised virtual twin development",
     "Mas, J. M. et al.",
@@ -437,21 +452,6 @@
       "name": "Joel N Eliason",
       "role": "Corresponding author",
       "aff": "Johns Hopkins University",
-      "email": ""
-     }
-    ]
-   ],
-   [
-    "10.64898/2026.12.19.775351",
-    "Proteomic Analysis of Aspergillus nidulans Under Chitin Synthesis Inhibition Characterizes MpkA-dependent Energy Metabolism and Stress Signaling",
-    "Umashankar, P. et al.",
-    "2026-12-30",
-    "https://doi.org/10.64898/2026.12.19.775351",
-    [
-     {
-      "name": "Mark R. Marten",
-      "role": "Corresponding author",
-      "aff": "Department of Chemical, Biochemical, and Environmental Engineering, University of Maryland Baltimore County",
       "email": ""
      }
     ]
@@ -760,6 +760,13 @@
  ],
  "news": [
   {
+   "t": "2026 World Mental Health Day Toolkit, Free Lyra Health Guide",
+   "s": "",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9URzVSOThZdUh0bElHbDBrdlh4SnNUWWNySTRweXFWV2VCSE9FN29mMkRMcDlRUW5PaDJCX3BCT2ZkUXphT09iNXE1ZzFUVDVBR3FFVkc3WlplejBzZ0hr?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
    "t": "Moonshot launches Kimi Life Science plugin with 20 research skills and 10+ biomedical databases",
    "s": "",
    "d": "2027-01-01",
@@ -795,6 +802,20 @@
    "src": "GenomeWeb"
   },
   {
+   "t": "How to Set Up Claude Cowork in 8 Steps: From Chaos to Mastery ($21 Value) FREE For a Limited Time",
+   "s": "",
+   "d": "2027-01-01",
+   "u": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQR0RGRXJoUDEzcnljQS1JZkZtWFlCOFpkdW44VDNFRG1welNsQTQ4WDNQbU5aY1lLamdXSkhZNHROUmM3TUlyVzd5NjFjUHEzOG9iUVVXLUczSHRmNXpyTW9VVnU1Sk54RHdIMHlrSEZtZGxIa0ttNFU4Vl9MMExTSkNTaHJ3dzBRcGEzYkZhLVQ4VGp6SzJwSmJseFJ5aHNOV21LbXhRVE9jbFdGRlFDWEVRQVJvWTlEYkFXT3FPdzZ1VzRWUFpsX3NRUXVUOHVXbVMxYXB4S1J5VVN1TkFBSUl3ODBoY1RTVEwyWUVmRk1WUURRMUctWEpXWXMxNXV0cGp1RGdBWQ?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
+   "t": "Competition -- Who, How, Why, Free New Patients Inc. Podcast",
+   "s": "",
+   "d": "2027-01-01",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT1dLU2ZZamZuZXZfZTVQeGxNY1Bid3BJRzVtMFZkakdFOVh3aFdKTDBKeEliMlhESTczcUs0VXU5TXpDa202cmR1NU1VeFhPVTNOUVJzUGZHdlJNZUNYNHZXOE42T0t2aHZ5TEpHZzV4WHlXeWZrWXp5a29EMmUwMGpGUUJpWFRPbFNsQy1fSk1EWmdKZGRDd3BZT2RPVEZvX05USUVaVTc2UTdQQXg0UXhzaUdTR3lyM3c?oc=5",
+   "src": "GenomeWeb"
+  },
+  {
    "t": "“China has developed a strong computational biology and AI talent base”",
    "s": "",
    "d": "2026-12-31",
@@ -827,13 +848,6 @@
    "s": "",
    "d": "2026-12-31",
    "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TRzVrNGE2Z21Idjd4WkhOMW9tWG5LeGJEdTNqdmhyd2hUcGlHNkpMRlVOUGZXZjZQMVpMZ2pRV2VQa0J6ZlhMTFhxeFdhYndBajRadmpJVVRIeTgxRVB0alEtVGs4cDhQYm81RXFVVXQ?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "5 Ways to Help Retention Right Now, Free Culture Amp eBook",
-   "s": "",
-   "d": "2026-12-31",
-   "u": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80MTBiUHVGZ0ZNMnU4VDV3UnVmRWwtbFZUdEFyck43Q05IX01DZ25SQ3JEdEpvbEFKRG4zandVMXJJUUZhVmJVdHR4X3RvZDBRWmNkMDFNczZLZ016VlQyLU93?oc=5",
    "src": "GenomeWeb"
   },
   {
@@ -893,18 +907,11 @@
    "src": "HealthTechZone"
   },
   {
-   "t": "ABL Texcell Diagnostics Raises €2M in Private Placement",
+   "t": "Yuhan Corporation to Build AI Drug Development Platform 'UNIVERSE' in the First Half of Next Year",
    "s": "",
    "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTnprY1ZCb2Z1dWxxcWFpZjRSYXBrbm5WS3l6UnNXR3hNQVBCcEFQS0tpQk1Bai1aSzNSR0VKSHM1cURsUTBqSzU0NUM3UjZqNE5wY0Nfck5OU2FoMUNFZkttVk5NVlkxTVp5WVl2NU5oa1dwS2pWbkJGRHVvZ3RFWjlqQ3VHLVJRZi1VZWZFN1JJUFJ4MExHUFR5UzB6ZlVLM21FU1lnN2xkeC1tMG9jZmNRU1I0UQ?oc=5",
-   "src": "GenomeWeb"
-  },
-  {
-   "t": "Juventas CAR T-Cell Leukemia Therapy Garners Approval in Saudi Arabia",
-   "s": "",
-   "d": "2026-12-30",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM0R1X0NnWTNoblNaQWhGOVAtUUhpS1R3bUdDTm1DclJ6R3pFZ2ptRTZWZ2lEWjFjSC1yUVlUamtlTjZ5T1FaN0hheFJzc2tCMjlNVWhoTzVQU1hGRVZTcFkwRmV4a2xLU3dMWGRETzgyX3hUaEwxMlEySEczWDBaXzR5bzVza3hmWURWdU5ySEIwWU9aU3ZTQUhqZ04taHRWay1V?oc=5",
-   "src": "GenomeWeb"
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB2QnMyVnktcGZ2S3gzeHFFQ1YtaGZFUzI3OUNVdHI2WXdZZV9rQzZEN19xQ25iZ0Z6Nml1SlRtd29qR3lQUVQyUnllZFpQZkNaUUc0c1lvSnhhbWFvZ2ctVHJqamNYZVVtNmR6bw?oc=5",
+   "src": "뉴스웍스"
   },
   {
    "t": "STAT+: As health AI exploded in 2026, here’s how researchers met the moment with evidence",
@@ -961,13 +968,6 @@
    "d": "2026-12-28",
    "u": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
    "src": "STAT"
-  },
-  {
-   "t": "New bioink balances printing stability and cellular dynamics",
-   "s": "Extrusion bioprinting offers a promising approach to constructing tissue-like structures by depositing living cells within hydrogel-based bioinks. However, a major challenge is that bioinks must be mechanically stable e…",
-   "d": "2026-12-28",
-   "u": "https://phys.org/news/2026-12-bioink-stability-cellular-dynamics.html",
-   "src": "Phys.org"
   }
  ],
  "jobs": [
@@ -1001,6 +1001,34 @@
   }
  ],
  "india_news": [
+  {
+   "t": "Kwatra seeks US backing for Indian biotech",
+   "s": "",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2NPeWNWM015M3FIRWllM1pFVk5sTDFnZlhaWVNsWEhRYThuWGtBYTJfOVJCRzRZb0NNYURvNjYxWjIyLS02M2U1ME0yV2ZuWUtHVXEtTElXNkU0cTQzOXNMUko5czg4SDVTdjNQRFM1Q1BuX0ZYc0ZIVjRPZ0RVT0FDb3M?oc=5",
+   "src": "Cityairnews"
+  },
+  {
+   "t": "Q-Line Biotech Profit and Loss Reports",
+   "s": "",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQW5VUWdQNUwzLXNYam1hVmZUYkE3eWNCZE4tdjlzTmlYUTJDQnRSdUtCSE1UU3hPZkRpR2ZQaFdiNXBjUjU3MVJLaUlhYWhQbHRsUC1Ga2w4LXhVNE9tc1Buc1dtSmJhRDJ1SGFaSlVvNW12d00zT3Bwd2ZGejdmODVPLURZZnM1NFJoblg4Qmk0a29UWkwwMQ?oc=5",
+   "src": "The Economic Times"
+  },
+  {
+   "t": "Shree Ganesh Biotech India Ltd Drops 11.11%: 5 Key Factors Behind the Steep Decline",
+   "s": "",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPMXZQYTVHa1haTlJ0VmRkOW9uWnFoeGVvcWVvOE5ibDJ3N1lPejgtLVg1bEtLNzF1TjZ5MWV6bEFaYjUwMTdZLUpOM1dLOFozcWM3UjdqYkFIVUZaMTBhTEhSekN0VmZoT3JlVFNrdmdITGRqc2wxb2tkTURscjZoSmlyaUxCZWJlRE1tdVZHOFR2NG1LWlQ3OG96cDZMeVhiUVpUR1QxbWFPbkNHVmIwdUpCc2tnMGVKeUtBMXNjTUtrdktUZ3RRTzBnTHA3MXQxcTNzMA?oc=5",
+   "src": "MarketsMojo"
+  },
+  {
+   "t": "IICT plans to set up a biotechnology incubator",
+   "s": "",
+   "d": "2027-01-02",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOUp4dDd4bnA1MVpySW9xaDVBV1Z4SHVwclQ2T0lsdVJsOWhDNm5tX1dZX2hvZlI5SThLTnFFcmxReTRfM0pEZlh2MFc3TlEwZnl4ajR3eWpVX2xka3NBV1UwN2ducEdBWTQxSGRMVW9MS2ZPd0VtOTUtZjJTTjNtekp6UmlabGpjMTdrZg?oc=5",
+   "src": "Projects Today"
+  },
   {
    "t": "India Biotech 50: Who Will Shape the Industry's Next Phase?",
    "s": "",
@@ -1055,34 +1083,6 @@
    "s": "",
    "d": "2027-01-01",
    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZEVCdmFKQXJEM3RvZVNTSkN4dmh0NmVWLTVIUE5uVXNSdGRhTTdwdUk5SUUzWkRQZS1CYzljdE96eGpTbVNXU0Z4Q3k2anVaUGV5TllhV0YxSTNzd3NJT3EtZnV5cV9xQlYtSGhvR1gzM3BwRjB2QjM1LWpmcTBoT2R0ZTBQaEUxZVUwWkJUX1JWN0twdEstMEJpUFZaVVZRejZ3Y0U3MVZUT3QxSVFla0Y4QmF1QTlwdVVXcUQ4TGZXY2IwaTJZSlo5MzlMdmIzMjJWbWl1a1NUVmRWVnZrYlFoX1FGSEFDdFBWdHk4bmFheHhF?oc=5",
-   "src": "BioSpectrum India"
-  },
-  {
-   "t": "“Accessibility is not separate from innovation, it is part of what makes an innovation worthwhile”",
-   "s": "",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNb21hWGJrYnRyeWFzN0RtcVIySjVUSmprZ2dfNy1pMmE0S2lycHVpbG1UOUNBcUpQekR2SWFlNGJYNm51WHJSTHBsXy1hUnk2bmNPQ2pKRHVPSGJpdFZlcXRIdTh3SHdsakNQZlhhWTJPdXdsTVFrNjFkc3hOT1lLYk00UHRYX256UFhubDlzUUVWelFkSEw1ZklFSGkzcHNJU3dBWGRZM0xsWFdHZ0FjTzJMNm5fMjd0UVhadk9MV3kwcXE5UkFwdWE2bXpSV0NkRXA0eUdpeDlxSk9HR2h5SGF5ZUt1U29Y?oc=5",
-   "src": "BioSpectrum India"
-  },
-  {
-   "t": "Beyond Kits: Can India Build a Competitive PCR Instrument Industry?",
-   "s": "",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNckNBUG14U3o5QjhIZy1mWHVMVlI2QUZqU2l1YXBHSktiRlpmSG9oa01LbnpnSGVuMF9nbU1MVVp2b2l2QllnY0xCdzVQbWNTaHp2YjFWMVF3d1pNeW1maFdrdkEyLUdfV1dnbDRwb3pSQno4QVBIel9kc1hGV0NQQnhBclBOajFVQURrMGo1OWRtQ0QzQ3V5MDE1QWVmaGR5Q0paSWNHb21jUkRrel92TFNyWENycW50?oc=5",
-   "src": "BioSpectrum India"
-  },
-  {
-   "t": "“For India to compete globally, we need to encourage Indian medtech companies to build for international markets from the outset”",
-   "s": "",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNNERBTGczc0NRNXJ0MlljREtfOExHT1pDQm9taTdOcE9TMzJZUElfNS0zTXZxcFU5UkNLZXZodkwxYVNibVNGZUFKbEM0UXpnS19BelNOMTFaXzZKOHhVNnpjUmFxSG5Bak02dWdmNnRuMzJ5dXNrWTV3VnRkalRlaEo1VFZSQzRUR2NHdjYtUk5OX2RUVHZrTTFrSTRIdklZZ29ISHRoREFIdEdUc2M3VnhUZHN0anJnX0ZUT053LURUb0M1akVCLVJQNXJMNk1hTzF0c3duU1lZRmNUenExd1VjQ0FDOGVnTEJoWkFtVzZQVkxub3duOUlzZ3h5eFR4dGFuS09rekYxZDEzVUZwemF1VQ?oc=5",
-   "src": "BioSpectrum India"
-  },
-  {
-   "t": "â Continued investment in health infrastructure can play an important role in expanding accessâ",
-   "s": "",
-   "d": "2027-01-01",
-   "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GZ1NVR29kWDlVNzZKY19Ea0M5cXlZY2Jxcm45MjVWS1JGT3FsVVpveDBneXF3eUFMS05oTm1zSXppcGFGZFpfcWNTcS1DbGF0Nk5pS2FjN19CYmV5clpz?oc=5",
    "src": "BioSpectrum India"
   }
  ],
@@ -1151,6 +1151,6 @@
   "TechCrunch": 0,
   "Google News: comp bio": 6,
   "Google News: AI bio startups": 17,
-  "Google News: GenomeWeb": 19
+  "Google News: GenomeWeb": 22
  }
 }
